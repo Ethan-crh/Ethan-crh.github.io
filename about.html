@@ -7,7 +7,7 @@
   <meta name="description" content="Portfolio d'Ethan Corcher : Data Engineer en alternance chez Atlas Copco, élève ingénieur en Systèmes d'Information à l'EPISEN et handballeur de Nationale 1 Élite.">
   <meta name="theme-color" content="#ffffff">
   <meta property="og:title" content="Ethan Corcher — Data Engineer">
-  <meta property="og:description" content="Data Engineer · Ingénieur SI · Handball Nationale 1 Élite">
+  <meta property="og:description" content="Data Engineer freelance · Dashboards Power BI, pipelines data, automatisation et sites web">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://ethan-crh.github.io/about.html">
   <meta property="og:locale" content="fr_FR">
@@ -23,7 +23,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400..600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
   <link rel="preconnect" href="https://images.pexels.com">
 
-  <link rel="stylesheet" href="assets/css/style.css?v=23">
+  <link rel="stylesheet" href="assets/css/style.css?v=28">
   <script>document.documentElement.classList.add("js");</script>
 </head>
 <body data-page="about">
@@ -39,6 +39,7 @@
       <nav aria-label="Principale">
         <ul class="nav__links">
           <li><a href="index.html" data-i18n="nav.home">Accueil</a></li>
+          <li><a href="services.html" data-i18n="nav.services">Services</a></li>
           <li><a href="about.html" aria-current="page" data-i18n="nav.about">À propos</a></li>
           <li><a href="projects.html" data-i18n="nav.projects">Projets</a></li>
           <li><a href="experience.html" data-i18n="nav.journey">Parcours</a></li>
@@ -62,6 +63,7 @@
   <div class="mobile-menu" id="mobile-menu" aria-hidden="true">
     <ul>
       <li><a href="index.html" data-i18n="nav.home">Accueil</a></li>
+      <li><a href="services.html" data-i18n="nav.services">Services</a></li>
       <li><a href="about.html" data-i18n="nav.about">À propos</a></li>
       <li><a href="projects.html" data-i18n="nav.projects">Projets</a></li>
       <li><a href="experience.html" data-i18n="nav.journey">Parcours</a></li>
@@ -89,11 +91,13 @@
           <ul class="facts" data-intro>
             <li><span class="label" data-i18n="about.f1.k">Basé</span><span data-i18n="about.f1.v">Région parisienne</span></li>
             <li><span class="label" data-i18n="about.f2.k">Diplôme</span><span data-i18n="about.f2.v">Ingénieur SI · 2027</span></li>
-            <li><span class="label label--launch" data-i18n="about.f3.k">Ouvert à</span><span data-i18n="about.f3.v">CDI Data Engineer · sept. 2027</span></li>
+            <li><span class="label label--launch" data-i18n="about.f3.k">Disponible</span><span data-i18n="about.f3.v">Missions freelance · dès maintenant</span></li>
           </ul>
+          <!-- Bouton CV : retirer "hidden" quand assets/cv/Ethan-Corcher-CV.pdf existe (comme sur les autres pages) -->
+          <a class="btn btn--blue magnetic about__cv" href="assets/cv/Ethan-Corcher-CV.pdf" download data-cv hidden data-intro data-i18n="cta.cv">Télécharger le CV</a>
         </div>
-        <figure class="portrait" data-intro>
-          <img src="assets/img/handball/studio-arms.webp" alt="Portrait d'Ethan Corcher">
+        <figure class="portrait portrait--headshot" data-intro>
+          <img src="assets/img/profile.webp" width="658" height="692" alt="Portrait d'Ethan Corcher, chemise noire, sur fond gris">
         </figure>
       </div>
     </section>
@@ -123,12 +127,13 @@
                 <span class="json__line json__row">  <span class="jk">"name"</span>: <span class="jv">"Ethan Corcher"</span>,</span>
                 <span class="json__line json__row">  <span class="jk">"role"</span>: <span class="jv" data-i18n="about.j.role">"Data Engineer (alternance) @ Atlas Copco"</span>,</span>
                 <span class="json__line json__row">  <span class="jk">"school"</span>: <span class="jv" data-i18n="about.j.school">"EPISEN — Ingénieur SI, 2027"</span>,</span>
+                <span class="json__line json__row">  <span class="jk">"code"</span>: [<span class="jv">"SQL"</span>, <span class="jv">"Python"</span>, <span class="jv">"PySpark"</span>, <span class="jv">"DAX"</span>],</span>
                 <span class="json__line json__row">  <span class="jk">"stack"</span>: [<span class="jv">"Azure"</span>, <span class="jv">"Databricks"</span>, <span class="jv">"Power BI"</span>, <span class="jv">"Power Platform"</span>],</span>
                 <span class="json__line json__row">  <span class="jk">"sport"</span>: <span class="jv" data-i18n="about.j.sport">"Handball · Nationale 1 Élite · ACBB · arrière"</span>,</span>
                 <span class="json__line json__row">  <span class="jk">"languages"</span>: { <span class="jk">"fr"</span>: <span class="jv" data-i18n="about.j.fr">"natif"</span>, <span class="jk">"en"</span>: <span class="jv">"TOEIC 870/990"</span> },</span>
                 <span class="json__line json__row">  <span class="jk">"side_project"</span>: <span class="jv" data-i18n="about.j.side">"WaterSafe — pollution marine"</span>,</span>
                 <span class="json__line json__row">  <span class="jk">"location"</span>: <span class="jv" data-i18n="about.j.loc">"Région parisienne"</span>,</span>
-                <span class="json__line json__row">  <span class="jk">"open_to"</span>: <span class="jv" data-i18n="about.j.open">"CDI Data Engineer · sept. 2027"</span></span>
+                <span class="json__line json__row">  <span class="jk">"open_to"</span>: <span class="jv" data-i18n="about.j.open">"Missions freelance · data &amp; web"</span></span>
                 <span class="json__line">}</span>
               </div>
             </div>
@@ -145,15 +150,15 @@
         </div>
         <div class="pillars">
           <article class="pillar" data-reveal>
-            <div class="pillar__media"><img loading="lazy" alt="" src="https://images.pexels.com/photos/577210/pexels-photo-577210.jpeg?auto=compress&cs=tinysrgb&w=1200"></div>
+            <div class="pillar__media"><img loading="lazy" alt="" src="https://images.pexels.com/photos/7948038/pexels-photo-7948038.jpeg?auto=compress&cs=tinysrgb&w=900"></div>
             <div class="pillar__body">
               <p class="label label--launch">Data</p>
               <h3 class="project__title" data-i18n="about.p1.title">La donnée au service de la décision.</h3>
-              <p data-i18n="about.p1.text">Dashboards Power BI, data engineering sur Azure et Databricks, automatisation avec Power Automate et Power Apps. Je m'intéresse surtout au data engineering, à l'analytics et à l'automatisation.</p>
+              <p data-i18n="about.p1.text">Dashboards Power BI, data engineering sur Azure et Databricks, automatisation avec Power Automate et Power Apps. Ce qui me plaît : rendre une donnée brute fiable et utile à ceux qui décident.</p>
             </div>
           </article>
           <article class="pillar" data-reveal>
-            <div class="pillar__media"><img loading="lazy" alt="Ethan Corcher en tir en suspension" src="assets/img/handball/jump-marolles.webp"></div>
+            <div class="pillar__media"><img loading="lazy" alt="Ethan Corcher assis sur le terrain, ballon à ses pieds" src="assets/img/handball/court-sit.webp"></div>
             <div class="pillar__body">
               <p class="label">Sport</p>
               <h3 class="project__title" data-i18n="about.p2.title">Le haut niveau comme école.</h3>
@@ -161,7 +166,7 @@
             </div>
           </article>
           <article class="pillar" data-reveal>
-            <div class="pillar__media"><img loading="lazy" alt="" src="https://images.pexels.com/photos/9341932/pexels-photo-9341932.jpeg?auto=compress&cs=tinysrgb&w=1200"></div>
+            <div class="pillar__media"><img loading="lazy" alt="" src="https://images.pexels.com/photos/7701934/pexels-photo-7701934.jpeg?auto=compress&cs=tinysrgb&w=900"></div>
             <div class="pillar__body">
               <p class="label" data-i18n="about.p3.label">Engagement</p>
               <h3 class="project__title" data-i18n="about.p3.title">WaterSafe, pour des océans plus propres.</h3>
@@ -176,21 +181,18 @@
     <section class="section timeline-sec" id="timeline">
       <div class="container">
         <p class="kicker" data-reveal data-i18n="about.t.kicker">Parcours</p>
-        <h2 class="display" style="margin-top:16px" data-reveal data-i18n="about.t.title">Point par point.</h2>
+        <h2 class="display" style="margin-top:16px" data-reveal data-i18n="about.t.title">Les étapes clés.</h2>
 
         <ol class="timeline">
-          <li class="tl"><span class="tl__date" data-i18n="about.t1.d">2021 – 2022</span><div class="tl__body"><h3 data-i18n="about.t1.t">PASS — Université Paris Cité</h3><p data-i18n="about.t1.p">Parcours d'Accès Spécifique Santé.</p></div></li>
-          <li class="tl"><span class="tl__date" data-i18n="about.t2.d">2022 – 2023</span><div class="tl__body"><h3 data-i18n="about.t2.t">Licence Sciences Physiques (L1) — UPEC</h3><p data-i18n="about.t2.p">Université Paris-Est Créteil.</p></div></li>
           <li class="tl"><span class="tl__date" data-i18n="about.t3.d">Sept. 2023</span><div class="tl__body"><h3 data-i18n="about.t3.t">Entrée à l'EPISEN</h3><p data-i18n="about.t3.p">Diplôme d'ingénieur en Systèmes d'Information, cursus en apprentissage.</p></div></li>
-          <li class="tl"><span class="tl__date" data-i18n="about.t4.d">2023 – 2024</span><div class="tl__body"><h3 data-i18n="about.t4.t">Jobs étudiants</h3><p data-i18n="about.t4.p">Équipier chez Bioburger (2023) puis chez BRUTUS (2024).</p></div></li>
-          <li class="tl"><span class="tl__date" data-i18n="about.t5.d">Juil. – Août 2024</span><div class="tl__body"><h3>Capgemini</h3><p data-i18n="about.t5.p">Stage d'observation en conseil cybersécurité.</p></div></li>
           <li class="tl"><span class="tl__date" data-i18n="about.t6.d">Sept. 2024</span><div class="tl__body"><h3 data-i18n="about.t6.t">Data Engineer chez Atlas Copco</h3><p data-i18n="about.t6.p">Alternance : Power BI, Azure, Databricks, Power Automate et Power Apps.</p></div></li>
           <li class="tl"><span class="tl__date" data-i18n="about.t7.d">Nov. 2025</span><div class="tl__body"><h3 data-i18n="about.t7.t">Co-fondation de WaterSafe</h3><p data-i18n="about.t7.p">Initiative étudiante contre la pollution marine.</p></div></li>
-          <li class="tl"><span class="tl__date">2026</span><div class="tl__body"><h3 data-i18n="about.t8.t">Quatre certifications</h3><p data-i18n="about.t8.p">IBM Data Fundamentals · TOEIC 870/990 · Net Zero 101 (UN CC:Learn) · Open Water Diver (SSI).</p></div></li>
           <li class="tl"><span class="tl__date" data-i18n="about.t9.d">Juin – Juil. 2026</span><div class="tl__body"><h3 data-i18n="about.t9.t">Kuala Lumpur, Malaisie</h3><p data-i18n="about.t9.p">Business Data &amp; Web Project Intern chez ITCO Niaga.</p></div></li>
           <li class="tl"><span class="tl__date" data-i18n="about.t10.d">Août 2026</span><div class="tl__body"><h3 data-i18n="about.t10.t">ACBB Handball — Nationale 1 Élite</h3><p data-i18n="about.t10.p">Arrière, en parallèle des études et de l'alternance.</p></div></li>
-          <li class="tl tl--next"><span class="tl__date">2027</span><div class="tl__body"><p class="label label--launch" data-i18n="about.t11.l">À venir</p><h3 data-i18n="about.t11.t">Diplôme d'ingénieur, et la suite</h3><p data-i18n="about.t11.p">Un CDI Data Engineer à partir de septembre 2027.</p></div></li>
+          <li class="tl tl--next"><span class="tl__date">2027</span><div class="tl__body"><p class="label label--launch" data-i18n="about.t11.l">À venir</p><h3 data-i18n="about.t11.t">Diplôme d'ingénieur, et la suite</h3><p data-i18n="about.t11.p">Freelance à plein temps à partir de septembre 2027.</p></div></li>
         </ol>
+        <!-- Version courte : le détail (formations, stages, jobs, certifications) est sur la page Parcours -->
+        <a class="text-link" href="experience.html" style="margin-top:8px" data-reveal data-i18n="hl.link">Tout le parcours</a>
       </div>
     </section>
 
@@ -263,6 +265,7 @@
           <h4 data-i18n="footer.nav">Navigation</h4>
           <ul>
             <li><a href="index.html" data-i18n="nav.home">Accueil</a></li>
+            <li><a href="services.html" data-i18n="nav.services">Services</a></li>
             <li><a href="about.html" data-i18n="nav.about">À propos</a></li>
             <li><a href="projects.html" data-i18n="nav.projects">Projets</a></li>
             <li><a href="experience.html" data-i18n="nav.journey">Parcours</a></li>
@@ -293,9 +296,9 @@
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
   <script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
-  <script src="assets/js/i18n.js?v=21"></script>
+  <script src="assets/js/i18n.js?v=25"></script>
   <script src="assets/js/main.js?v=9"></script>
   <script src="assets/js/crop-tool.js?v=1"></script>
-  <script src="assets/js/about.js?v=1"></script>
+  <script src="assets/js/about.js?v=2"></script>
 </body>
 </html>

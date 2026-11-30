@@ -4,10 +4,10 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Ethan Corcher — Data Engineer</title>
-  <meta name="description" content="Portfolio d'Ethan Corcher : Data Engineer en alternance chez Atlas Copco, élève ingénieur en Systèmes d'Information à l'EPISEN et handballeur de Nationale 1 Élite.">
+  <meta name="description" content="Ethan Corcher, Data Engineer freelance en région parisienne : dashboards Power BI, pipelines data (Azure, Databricks), automatisation et sites web. Ingénieur SI (EPISEN), Data Engineer chez Atlas Copco.">
   <meta name="theme-color" content="#ffffff">
   <meta property="og:title" content="Ethan Corcher — Data Engineer">
-  <meta property="og:description" content="Data Engineer · Ingénieur SI · Handball Nationale 1 Élite">
+  <meta property="og:description" content="Data Engineer freelance · Dashboards Power BI, pipelines data, automatisation et sites web">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://ethan-crh.github.io/">
   <meta property="og:locale" content="fr_FR">
@@ -23,7 +23,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400..600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
   <link rel="preconnect" href="https://images.pexels.com">
 
-  <link rel="stylesheet" href="assets/css/style.css?v=23">
+  <link rel="stylesheet" href="assets/css/style.css?v=28">
   <script>document.documentElement.classList.add("js");</script>
 </head>
 <body>
@@ -39,6 +39,7 @@
       <nav aria-label="Principale">
         <ul class="nav__links">
           <li><a href="index.html" aria-current="page" data-i18n="nav.home">Accueil</a></li>
+          <li><a href="services.html" data-i18n="nav.services">Services</a></li>
           <li><a href="about.html" data-i18n="nav.about">À propos</a></li>
           <li><a href="projects.html" data-i18n="nav.projects">Projets</a></li>
           <li><a href="experience.html" data-i18n="nav.journey">Parcours</a></li>
@@ -62,6 +63,7 @@
   <div class="mobile-menu" id="mobile-menu" aria-hidden="true">
     <ul>
       <li><a href="index.html" data-i18n="nav.home">Accueil</a></li>
+      <li><a href="services.html" data-i18n="nav.services">Services</a></li>
       <li><a href="about.html" data-i18n="nav.about">À propos</a></li>
       <li><a href="projects.html" data-i18n="nav.projects">Projets</a></li>
       <li><a href="experience.html" data-i18n="nav.journey">Parcours</a></li>
@@ -84,7 +86,7 @@
       <div class="hero__stage">
 
         <div class="hero__intro">
-          <span class="label label--launch" data-i18n="hero.status">Ouvert aux opportunités · 2027</span>
+          <span class="label label--launch" data-i18n="hero.status">Disponible pour des missions freelance</span>
           <p class="kicker" data-i18n="hero.kicker">Data Engineer chez Atlas Copco</p>
           <h1 class="hero__name" id="hero-title" aria-label="Ethan Corcher" data-split>Ethan Corcher.</h1>
           <p class="hero__lead" data-i18n="hero.lead">Élève ingénieur en Systèmes d'Information à l'EPISEN · Handballeur de haut niveau en Nationale&nbsp;1 Élite.</p>
@@ -258,8 +260,8 @@
         <div class="hero__fade">
           <div class="callout">
             <div>
-              <p class="callout__title" data-i18n="hero.callout.title">CDI Data Engineer</p>
-              <p class="callout__sub" data-i18n="hero.callout.sub">À partir de septembre 2027</p>
+              <p class="callout__title" data-i18n="hero.callout.title">Data Engineer freelance</p>
+              <p class="callout__sub" data-i18n="hero.callout.sub">Missions data &amp; web · dès maintenant</p>
             </div>
             <a class="btn btn--blue magnetic" href="contact.html" data-i18n="hero.callout.btn">Me contacter</a>
           </div>
@@ -279,6 +281,65 @@
         <p class="kicker" data-reveal data-i18n="manifesto.kicker">En bref</p>
         <p class="manifesto__text" id="manifestoText" data-i18n="manifesto.text">Je conçois et optimise des solutions data qui aident à décider et rendent les opérations plus efficaces. Ce que le haut niveau m'a appris — rigueur, résilience, esprit d'équipe — je l'applique à chaque projet.</p>
         <a class="text-link" href="about.html" data-reveal data-i18n="manifesto.link">En savoir plus sur moi</a>
+      </div>
+    </section>
+
+    <!-- ================= SERVICES (offre freelance) ================= -->
+    <section class="section services" id="services" aria-labelledby="services-title">
+      <div class="container">
+        <div class="services__head">
+          <p class="kicker" data-reveal data-i18n="sv.kicker">Services</p>
+          <h2 class="display" id="services-title" data-reveal data-i18n="sv.title">Ce que je peux faire pour vous.</h2>
+          <p class="services__lead" data-reveal data-i18n="sv.lead">Des missions freelance concrètes, du besoin à la livraison. Petits projets dès maintenant, à plein temps à partir de septembre 2027.</p>
+        </div>
+
+        <div class="services__grid">
+          <article class="svc" data-reveal>
+            <span class="svc__num">01</span>
+            <p class="label svc__name" data-i18n="sv.1.name">Dashboards Power BI</p>
+            <h3 class="svc__title" data-i18n="sv.1.title">Vos chiffres clés, lisibles en un coup d'œil.</h3>
+            <p class="svc__text" data-i18n="sv.1.text">Je connecte vos sources (Excel, bases SQL, ERP…), je modélise les données et je construis des rapports clairs pour piloter votre activité.</p>
+            <p class="svc__deliv"><span data-i18n="sv.deliv">Livrable</span> <span data-i18n="sv.1.deliv">Rapport Power BI publié et modèle de données documenté.</span></p>
+            <ul class="svc__tools"><li>Power BI</li><li>DAX</li><li>SQL</li></ul>
+          </article>
+          <article class="svc" data-reveal>
+            <span class="svc__num">02</span>
+            <p class="label svc__name" data-i18n="sv.2.name">Pipelines data</p>
+            <h3 class="svc__title" data-i18n="sv.2.title">Des données fiables, sans ressaisie.</h3>
+            <p class="svc__text" data-i18n="sv.2.text">Je collecte, nettoie et centralise vos données dans le cloud pour qu'elles arrivent prêtes à l'analyse, automatiquement.</p>
+            <p class="svc__deliv"><span data-i18n="sv.deliv">Livrable</span> <span data-i18n="sv.2.deliv">Pipeline planifié sur Azure ou Databricks, avec contrôles qualité.</span></p>
+            <ul class="svc__tools"><li>Azure</li><li>Databricks</li><li>PySpark</li><li>SQL</li></ul>
+          </article>
+          <article class="svc" data-reveal>
+            <span class="svc__num">03</span>
+            <p class="label svc__name" data-i18n="sv.3.name">Automatisation</p>
+            <h3 class="svc__title" data-i18n="sv.3.title">Moins de tâches répétitives.</h3>
+            <p class="svc__text" data-i18n="sv.3.text">J'automatise vos process manuels (exports, relances, validations, saisies) et je crée de petites applications métier.</p>
+            <p class="svc__deliv"><span data-i18n="sv.deliv">Livrable</span> <span data-i18n="sv.3.deliv">Flux Power Automate ou application Power Apps prêts à l'emploi.</span></p>
+            <ul class="svc__tools"><li>Power Automate</li><li>Power Apps</li><li>Python</li></ul>
+          </article>
+          <article class="svc" data-reveal>
+            <span class="svc__num">04</span>
+            <p class="label svc__name" data-i18n="sv.4.name">Sites web</p>
+            <h3 class="svc__title" data-i18n="sv.4.title">Un site rapide, moderne et bilingue.</h3>
+            <p class="svc__text" data-i18n="sv.4.text">Je conçois et développe des sites vitrines responsive, comme le site corporate d'ITCO Niaga à Kuala Lumpur.</p>
+            <p class="svc__deliv"><span data-i18n="sv.deliv">Livrable</span> <span data-i18n="sv.4.deliv">Site en ligne, optimisé pour le mobile et le référencement.</span></p>
+            <ul class="svc__tools"><li>React</li><li>Vite</li><li>i18next</li></ul>
+          </article>
+        </div>
+
+        <div class="process">
+          <h3 class="process__title" data-reveal data-i18n="sv.p.title">Comment je travaille</h3>
+          <ol class="process__steps">
+            <li data-reveal><span class="process__n">1</span><div><h4 data-i18n="sv.p1.t">Échange</h4><p data-i18n="sv.p1.p">On parle de votre besoin, de vos données et de vos objectifs.</p></div></li>
+            <li data-reveal><span class="process__n">2</span><div><h4 data-i18n="sv.p2.t">Proposition</h4><p data-i18n="sv.p2.p">Je vous envoie un périmètre, un délai et un devis clairs.</p></div></li>
+            <li data-reveal><span class="process__n">3</span><div><h4 data-i18n="sv.p3.t">Livraison</h4><p data-i18n="sv.p3.p">Je livre une solution documentée et je vous montre comment l'utiliser.</p></div></li>
+          </ol>
+          <div class="services__actions" data-reveal>
+            <a class="btn btn--blue btn--lg magnetic" href="services.html" data-i18n="sv.more">Voir les offres et les tarifs</a>
+            <a class="text-link services__link" href="contact.html" data-i18n="sv.cta">Parler de votre projet</a>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -469,7 +530,7 @@
       <div class="container">
         <p class="kicker" data-reveal data-i18n="cta.kicker">Contact</p>
         <h2 class="display" data-reveal data-i18n="cta.title">Parlons data.</h2>
-        <p class="cta__text" data-reveal data-i18n="cta.text">Ouvert à un CDI Data Engineer à partir de septembre 2027. Basé en région parisienne, mobile pour les bons projets.</p>
+        <p class="cta__text" data-reveal data-i18n="cta.text">Dashboards Power BI, pipelines data, automatisation ou site web : je prends des missions freelance dès maintenant, et à plein temps à partir de septembre 2027. Basé en région parisienne, à distance ou sur site.</p>
         <div class="cta__actions" data-reveal>
           <a class="btn btn--blue btn--lg magnetic" href="contact.html" data-i18n="cta.btn">Me contacter</a>
           <a class="btn btn--outline btn--lg magnetic" href="https://www.linkedin.com/in/ethan-corcher-4b4594290/" target="_blank" rel="noopener">LinkedIn</a>
@@ -493,6 +554,7 @@
           <h4 data-i18n="footer.nav">Navigation</h4>
           <ul>
             <li><a href="index.html" data-i18n="nav.home">Accueil</a></li>
+            <li><a href="services.html" data-i18n="nav.services">Services</a></li>
             <li><a href="about.html" data-i18n="nav.about">À propos</a></li>
             <li><a href="projects.html" data-i18n="nav.projects">Projets</a></li>
             <li><a href="experience.html" data-i18n="nav.journey">Parcours</a></li>
@@ -523,7 +585,7 @@
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
   <script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
-  <script src="assets/js/i18n.js?v=21"></script>
+  <script src="assets/js/i18n.js?v=25"></script>
   <script src="assets/js/main.js?v=9"></script>
   <script src="assets/js/crop-tool.js?v=1"></script>
 </body>

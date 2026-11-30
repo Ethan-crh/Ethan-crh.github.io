@@ -75,7 +75,7 @@
   /* -------------------------------------------------------
      5. Portrait : légère parallaxe
      ------------------------------------------------------- */
-  gsap.to(".portrait__placeholder, .portrait img", {
+  gsap.to(".portrait__placeholder, .portrait:not(.portrait--headshot) img", {
     yPercent: 6, ease: "none",
     scrollTrigger: { trigger: ".page-hero", start: "top top", end: "bottom top", scrub: true },
   });

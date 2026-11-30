@@ -13,3 +13,6 @@ desktop.ini
 .vscode/
 .idea/
 *.swp
+
+# Notes de travail privées (étude d'offre, prix…)
+notes/
