@@ -1,0 +1,522 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Ethan Corcher — Data Engineer</title>
+  <meta name="description" content="Portfolio d'Ethan Corcher : Data Engineer en alternance chez Atlas Copco, élève ingénieur en Systèmes d'Information à l'EPISEN et handballeur de Nationale 1 Élite.">
+  <meta name="theme-color" content="#ffffff">
+  <meta property="og:title" content="Ethan Corcher — Data Engineer">
+  <meta property="og:description" content="Data Engineer · Ingénieur SI · Handball Nationale 1 Élite">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400..600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://images.pexels.com">
+
+  <link rel="stylesheet" href="assets/css/style.css?v=22">
+  <script>document.documentElement.classList.add("js");</script>
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="skip">Aller au contenu</a>
+
+  <!-- ================= NAV ================= -->
+  <header class="nav" id="nav">
+    <div class="container nav__inner">
+      <a class="nav__brand" href="index.html" aria-label="Ethan Corcher">
+        <span class="nav__mark" aria-hidden="true">EC</span>
+        <span>Ethan Corcher</span>
+      </a>
+      <nav aria-label="Principale">
+        <ul class="nav__links">
+          <li><a href="index.html" aria-current="page" data-i18n="nav.home">Accueil</a></li>
+          <li><a href="about.html" data-i18n="nav.about">À propos</a></li>
+          <li><a href="projects.html" data-i18n="nav.projects">Projets</a></li>
+          <li><a href="experience.html" data-i18n="nav.journey">Parcours</a></li>
+          <li><a href="handball.html" data-i18n="nav.handball">Handball</a></li>
+          <li><a href="contact.html" data-i18n="nav.contact">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="nav__actions">
+        <div class="lang" role="group" data-i18n-attr="aria-label:nav.lang" aria-label="Choisir la langue">
+          <button type="button" data-lang="fr" aria-pressed="true">FR</button>
+          <button type="button" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+        <a class="btn btn--blue magnetic" href="contact.html" data-i18n="nav.cta">Me contacter</a>
+        <button class="nav__burger" type="button" aria-expanded="false" aria-controls="mobile-menu" data-i18n-attr="aria-label:nav.menu" aria-label="Ouvrir le menu">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-menu" id="mobile-menu" aria-hidden="true">
+    <ul>
+      <li><a href="index.html" data-i18n="nav.home">Accueil</a></li>
+      <li><a href="about.html" data-i18n="nav.about">À propos</a></li>
+      <li><a href="projects.html" data-i18n="nav.projects">Projets</a></li>
+      <li><a href="experience.html" data-i18n="nav.journey">Parcours</a></li>
+          <li><a href="handball.html" data-i18n="nav.handball">Handball</a></li>
+      <li><a href="contact.html" data-i18n="nav.contact">Contact</a></li>
+    </ul>
+    <div class="mobile-menu__foot">
+      <div class="lang" role="group" data-i18n-attr="aria-label:nav.lang" aria-label="Choisir la langue">
+        <button type="button" data-lang="fr" aria-pressed="true">FR</button>
+        <button type="button" data-lang="en" aria-pressed="false">EN</button>
+      </div>
+      <a class="btn btn--blue" href="contact.html" data-i18n="nav.cta">Me contacter</a>
+    </div>
+  </div>
+
+  <main id="main">
+
+    <!-- ================= HERO : DATA ZOOM ================= -->
+    <section class="hero" id="hero" aria-labelledby="hero-title">
+      <div class="hero__stage">
+
+        <div class="hero__intro">
+          <span class="label label--launch" data-i18n="hero.status">Ouvert aux opportunités · 2027</span>
+          <p class="kicker" data-i18n="hero.kicker">Data Engineer chez Atlas Copco</p>
+          <h1 class="hero__name" id="hero-title" aria-label="Ethan Corcher" data-split>Ethan Corcher.</h1>
+          <p class="hero__lead" data-i18n="hero.lead">Élève ingénieur en Systèmes d'Information à l'EPISEN · Handballeur de haut niveau en Nationale&nbsp;1 Élite.</p>
+        </div>
+
+        <!-- Page data plein écran -->
+        <div class="device" id="device" aria-hidden="true">
+          <div class="device__inner">
+            <div class="device__screen">
+              <div class="screen">
+
+                <!-- 1. Notebook Databricks -->
+                <div class="nb">
+                  <div class="nb__bar">
+                    <span class="nb__dots"><i></i><i></i><i></i></span>
+                    <span class="nb__tab">ops_pipeline</span>
+                    <span class="nb__path">Workspace › Data Engineering › ops_pipeline.py</span>
+                    <span class="nb__run"><b>▶</b> Run all</span>
+                  </div>
+                  <div class="nb__body">
+                    <aside class="nb__side">
+                      <h5>Catalog</h5>
+                      <ul>
+                        <li><span class="dot dot--bronze"></span>bronze</li>
+                        <li class="sub">ops_events</li>
+                        <li><span class="dot dot--silver"></span>silver</li>
+                        <li class="sub">ops_clean</li>
+                        <li><span class="dot dot--gold"></span>gold</li>
+                        <li class="sub is-active">ops_kpi</li>
+                      </ul>
+                      <h5>Jobs</h5>
+                      <ul>
+                        <li><span class="dot dot--ok"></span>daily_refresh</li>
+                        <li class="sub">Every day · 08:00</li>
+                      </ul>
+                    </aside>
+                    <div class="nb__cells">
+                      <div class="cell">
+                        <div class="cell__head"><span>Cmd 1 · Python</span><span class="cell__status">PySpark</span><i class="cell__progress"></i></div>
+                        <div class="code">
+                          <span class="code__line"><span class="t"><span class="k">from</span> pyspark.sql <span class="k">import</span> functions <span class="k">as</span> F</span></span>
+                          <span class="code__line"><span class="t"> </span></span>
+                          <span class="code__line"><span class="t"><span class="c"># Bronze → Silver → Gold</span></span></span>
+                          <span class="code__line"><span class="t">raw = spark.read.<span class="f">table</span>(<span class="s">"bronze.ops_events"</span>)</span></span>
+                          <span class="code__line"><span class="t"> </span></span>
+                          <span class="code__line"><span class="t">clean = (raw.<span class="f">dropDuplicates</span>([<span class="s">"event_id"</span>])</span></span>
+                          <span class="code__line"><span class="t">         .<span class="f">filter</span>(F.<span class="f">col</span>(<span class="s">"status"</span>) == <span class="s">"OK"</span>)</span></span>
+                          <span class="code__line"><span class="t">         .<span class="f">withColumn</span>(<span class="s">"week"</span>, F.<span class="f">weekofyear</span>(<span class="s">"ts"</span>)))</span></span>
+                          <span class="code__line"><span class="t"> </span></span>
+                          <span class="code__line"><span class="t">kpi = clean.<span class="f">groupBy</span>(<span class="s">"week"</span>, <span class="s">"site"</span>).<span class="f">agg</span>(</span></span>
+                          <span class="code__line"><span class="t">    F.<span class="f">count</span>(<span class="s">"*"</span>).<span class="f">alias</span>(<span class="s">"rows"</span>),</span></span>
+                          <span class="code__line"><span class="t">    F.<span class="f">avg</span>(<span class="s">"refresh_s"</span>).<span class="f">alias</span>(<span class="s">"refresh_s"</span>))</span></span>
+                          <span class="code__line"><span class="t"> </span></span>
+                          <span class="code__line"><span class="t">kpi.write.<span class="f">mode</span>(<span class="s">"overwrite"</span>).<span class="f">saveAsTable</span>(<span class="s">"gold.ops_kpi"</span>)<span class="caret"></span></span></span>
+                        </div>
+                        <div class="cell__out"><span class="ok">✓</span> Command took 3.21 s · <b>1,248,532</b> rows → gold.ops_kpi</div>
+                      </div>
+
+                      <div class="cell cell--sql">
+                        <div class="cell__head"><span>Cmd 2 · SQL</span><span class="cell__status">Serverless</span></div>
+                        <div class="code">
+                          <span class="code__line"><span class="t"><span class="k">SELECT</span> week, <span class="f">SUM</span>(rows) <span class="k">AS</span> rows, <span class="f">AVG</span>(refresh_s)</span></span>
+                          <span class="code__line"><span class="t"><span class="k">FROM</span> gold.ops_kpi <span class="k">GROUP BY</span> week <span class="k">ORDER BY</span> week <span class="k">DESC</span></span></span>
+                        </div>
+                        <div class="rt">
+                          <span class="rt__h">week</span><span class="rt__h">rows</span><span class="rt__h">refresh_s</span>
+                          <span>W12</span><span>1,248,532</span><span>3.2</span>
+                          <span>W11</span><span>1,160,204</span><span>3.4</span>
+                          <span>W10</span><span>1,020,388</span><span>3.9</span>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- 2. Dashboard façon Power BI -->
+                <div class="bi">
+                  <div class="bi__rail">
+                    <span class="bi__logo"><i></i><i></i><i></i></span>
+                    <span class="is-active"></span><span></span><span></span><span></span>
+                  </div>
+                  <div class="bi__main">
+                    <div class="bi__head">
+                      <div>
+                        <p class="bi__title">Operations Overview</p>
+                        <p class="bi__sub" data-i18n="bi.sub">Rapport de démonstration · données fictives</p>
+                      </div>
+                      <div class="bi__filters">
+                        <span class="bi__pill">2026 ▾</span>
+                        <span class="bi__pill">All sites ▾</span>
+                        <span class="bi__pill bi__pill--live">● gold.ops_kpi · refreshed</span>
+                      </div>
+                    </div>
+                    <div class="bi__grid">
+                      <div class="tile kpi">
+                        <p class="kpi__label">Pipeline runs</p>
+                        <p class="kpi__value" data-to="1284" data-dec="0">1,284</p>
+                        <p class="kpi__delta">▲ 8.2% vs 2025</p>
+                        <svg class="spark" viewBox="0 0 100 40" preserveAspectRatio="none"><path data-spark="3,4,4,5,6,6,7,8"/></svg>
+                      </div>
+                      <div class="tile kpi">
+                        <p class="kpi__label">Rows processed</p>
+                        <p class="kpi__value" data-to="12.4" data-dec="1" data-suffix="M">12.4M</p>
+                        <p class="kpi__delta">▲ 14.1% vs 2025</p>
+                        <svg class="spark" viewBox="0 0 100 40" preserveAspectRatio="none"><path data-spark="4,5,5,6,7,8,8,9"/></svg>
+                      </div>
+                      <div class="tile kpi">
+                        <p class="kpi__label">Avg refresh time</p>
+                        <p class="kpi__value" data-to="3.2" data-dec="1" data-suffix=" s">3.2 s</p>
+                        <p class="kpi__delta">▼ 41% faster</p>
+                        <svg class="spark" viewBox="0 0 100 40" preserveAspectRatio="none"><path data-spark="9,8,8,6,5,5,4,3"/></svg>
+                      </div>
+                      <div class="tile kpi">
+                        <p class="kpi__label">Automated flows</p>
+                        <p class="kpi__value" data-to="37" data-dec="0">37</p>
+                        <p class="kpi__delta">▲ 12 this year</p>
+                        <svg class="spark" viewBox="0 0 100 40" preserveAspectRatio="none"><path data-spark="1,2,3,3,4,5,6,7"/></svg>
+                      </div>
+
+                      <div class="tile tile--chart" id="zoomTarget">
+                        <div class="tile__head">
+                          <span class="tile__title">Rows processed per week</span>
+                          <span class="legend"><i class="lg lg--a"></i>2026<i class="lg lg--b"></i>2025</span>
+                        </div>
+                        <div class="chart">
+                          <div class="chart__y"><span style="top:0%">1.4M</span><span style="top:25%">1.05M</span><span style="top:50%">0.7M</span><span style="top:75%">0.35M</span><span style="top:100%">0</span></div>
+                          <div class="chart__plot">
+                            <svg class="chart__grid" viewBox="0 0 100 100" preserveAspectRatio="none"><path d="M0,0H100M0,25H100M0,50H100M0,75H100M0,100H100"/></svg>
+                            <svg class="series" viewBox="0 0 100 100" preserveAspectRatio="none">
+                              <path class="series__area"/>
+                              <path class="series__prev"/>
+                              <path class="series__line"/>
+                            </svg>
+                            <span class="chart__dot"><i></i></span>
+                            <span class="chart__tip">W12 · 1.25M</span>
+                          </div>
+                          <div class="chart__x"><span>W1</span><span>W2</span><span>W3</span><span>W4</span><span>W5</span><span>W6</span><span>W7</span><span>W8</span><span>W9</span><span>W10</span><span>W11</span><span>W12</span></div>
+                        </div>
+                      </div>
+
+                      <div class="tile tile--donut">
+                        <p class="tile__title">Data quality</p>
+                        <div class="donut">
+                          <svg viewBox="0 0 42 42">
+                            <path class="donut__track" d="M21,5.1a15.9,15.9 0 1 1 0,31.8a15.9,15.9 0 1 1 0,-31.8"/>
+                            <path class="donut__val" pathLength="1" d="M21,5.1a15.9,15.9 0 1 1 0,31.8a15.9,15.9 0 1 1 0,-31.8"/>
+                          </svg>
+                          <p class="donut__label"><b>98.7%</b><small>valid rows</small></p>
+                        </div>
+                      </div>
+
+                      <div class="tile tile--bars">
+                        <p class="tile__title">Runs by source</p>
+                        <ul class="bars">
+                          <li><span>Azure SQL</span><span class="bar"><i style="width:84%"></i></span><span>42%</span></li>
+                          <li><span>SAP</span><span class="bar"><i style="width:52%"></i></span><span>26%</span></li>
+                          <li><span>SharePoint</span><span class="bar"><i style="width:28%"></i></span><span>14%</span></li>
+                          <li><span>Excel</span><span class="bar"><i style="width:22%"></i></span><span>11%</span></li>
+                          <li><span>API</span><span class="bar"><i style="width:14%"></i></span><span>7%</span></li>
+                        </ul>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero__fade">
+          <div class="callout">
+            <div>
+              <p class="callout__title" data-i18n="hero.callout.title">CDI Data Engineer</p>
+              <p class="callout__sub" data-i18n="hero.callout.sub">À partir de septembre 2027</p>
+            </div>
+            <a class="btn btn--blue magnetic" href="contact.html" data-i18n="hero.callout.btn">Me contacter</a>
+          </div>
+        </div>
+
+        <div class="hero__caption" aria-hidden="true">
+          <p class="kicker" data-i18n="caption.kicker">Data · Décision · Impact</p>
+          <p class="display" data-i18n="caption.title">Des données qui font décider.</p>
+          <p class="hero__caption-body" data-i18n="caption.body">Pipelines sur Azure et Databricks, dashboards Power BI, processus automatisés&nbsp;: je transforme la donnée brute en leviers d'action.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= MANIFESTO ================= -->
+    <section class="section manifesto" id="manifesto">
+      <div class="container">
+        <p class="kicker" data-reveal data-i18n="manifesto.kicker">En bref</p>
+        <p class="manifesto__text" id="manifestoText" data-i18n="manifesto.text">Je conçois et optimise des solutions data qui aident à décider et rendent les opérations plus efficaces. Ce que le haut niveau m'a appris — rigueur, résilience, esprit d'équipe — je l'applique à chaque projet.</p>
+        <a class="text-link" href="about.html" data-reveal data-i18n="manifesto.link">En savoir plus sur moi</a>
+      </div>
+    </section>
+
+    <!-- ================= HIGHLIGHTS (horizontal) ================= -->
+    <section class="section section--mist highlights" id="highlights">
+      <div class="highlights__pin">
+      <div class="container highlights__head">
+        <h2 class="heading" data-reveal data-i18n="hl.title">Les points forts.</h2>
+        <a class="text-link" href="experience.html" data-reveal data-i18n="hl.link">Tout le parcours</a>
+      </div>
+
+      <div class="highlights__viewport">
+        <div class="highlights__track" id="hlTrack">
+          <article class="hl-card">
+            <div class="hl-card__text">
+              <p class="label label--launch" data-i18n="hl1.label">Alternance · Depuis sept. 2024</p>
+              <h3 class="feature-heading" data-i18n="hl1.title">Data Engineer chez Atlas Copco.</h3>
+              <p data-i18n="hl1.text">Dashboards Power BI, data engineering sur Azure et Databricks, automatisation des processus métier avec Power Automate et Power Apps.</p>
+            </div>
+            <div class="hl-card__media"><img loading="lazy" alt="" src="https://images.pexels.com/photos/577210/pexels-photo-577210.jpeg?auto=compress&cs=tinysrgb&w=1600"></div>
+          </article>
+
+          <article class="hl-card hl-card--dark">
+            <div class="hl-card__text">
+              <p class="label" data-i18n="hl2.label">ACBB Handball · Nationale 1 Élite</p>
+              <h3 class="feature-heading" data-i18n="hl2.title">Arrière en Nationale 1 Élite.</h3>
+              <p data-i18n="hl2.text">Le haut niveau, en parallèle des études et de l'alternance. Ancien ailier gauche, arrière depuis cinq ans.</p>
+            </div>
+            <div class="hl-card__media"><img loading="lazy" alt="" src="assets/img/handball/acbb-clap.webp"></div>
+          </article>
+
+          <article class="hl-card">
+            <div class="hl-card__text">
+              <p class="label" data-i18n="hl3.label">ITCO Niaga · Juin – Juil. 2026</p>
+              <h3 class="feature-heading" data-i18n="hl3.title">Deux mois à Kuala Lumpur.</h3>
+              <p data-i18n="hl3.text">Refonte du site corporate avec l'équipe d'ingénieurs et appui aux initiatives business data.</p>
+            </div>
+            <div class="hl-card__media"><img loading="lazy" alt="" src="https://images.pexels.com/photos/5646180/pexels-photo-5646180.jpeg?auto=compress&cs=tinysrgb&w=1600"></div>
+          </article>
+
+          <article class="hl-card">
+            <div class="hl-card__text">
+              <p class="label" data-i18n="hl4.label">Co-fondateur · Depuis nov. 2025</p>
+              <h3 class="feature-heading" data-i18n="hl4.title">WaterSafe, contre la pollution marine.</h3>
+              <p data-i18n="hl4.text">Une initiative étudiante : recherche, analyse des solutions existantes, échanges avec les acteurs du secteur et pistes data &amp; tech.</p>
+            </div>
+            <div class="hl-card__media"><img loading="lazy" alt="" src="https://images.pexels.com/photos/9341932/pexels-photo-9341932.jpeg?auto=compress&cs=tinysrgb&w=1600"></div>
+          </article>
+
+          <article class="hl-card">
+            <div class="hl-card__text">
+              <p class="label" data-i18n="hl5.label">EPISEN · 2023 – 2027</p>
+              <h3 class="feature-heading" data-i18n="hl5.title">Ingénieur SI en 2027.</h3>
+              <p data-i18n="hl5.text">Un cursus en apprentissage : génie logiciel, bases de données, programmation et systèmes d'information.</p>
+            </div>
+            <div class="hl-card__media"><img loading="lazy" alt="" src="https://images.pexels.com/photos/16173473/pexels-photo-16173473.jpeg?auto=compress&cs=tinysrgb&w=1600"></div>
+          </article>
+        </div>
+      </div>
+
+      <div class="playback" aria-hidden="true">
+        <div class="playback__pill" id="hlDots">
+          <span class="playback__dot is-active"></span><span class="playback__dot"></span><span class="playback__dot"></span><span class="playback__dot"></span><span class="playback__dot"></span>
+        </div>
+      </div>
+      </div>
+    </section>
+
+    <!-- ================= STATS ================= -->
+    <section class="section stats" id="stats">
+      <div class="container">
+        <p class="kicker" data-reveal data-i18n="stats.kicker">En chiffres</p>
+        <h2 class="display" style="margin-top:16px" data-reveal data-i18n="stats.title">L'essentiel, sans détour.</h2>
+        <div class="stats__grid">
+          <div class="stat" data-reveal>
+            <p class="stat__value"><span data-count="2">0</span><small>+</small></p>
+            <p class="stat__label" data-i18n="stats.s1">années d'alternance en data chez Atlas Copco</p>
+          </div>
+          <div class="stat" data-reveal>
+            <p class="stat__value"><span>N1</span></p>
+            <p class="stat__label" data-i18n="stats.s2">niveau de jeu en handball, avec l'ACBB</p>
+          </div>
+          <div class="stat" data-reveal>
+            <p class="stat__value"><span data-count="870">0</span><small>/990</small></p>
+            <p class="stat__label" data-i18n="stats.s3">au TOEIC — anglais courant professionnel</p>
+          </div>
+          <div class="stat" data-reveal>
+            <p class="stat__value"><span data-count="4">0</span></p>
+            <p class="stat__label" data-i18n="stats.s4">certifications obtenues en 2026</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= EDITORIAL 1 : DATA ================= -->
+    <section class="section" id="data" style="padding-top:0">
+      <div class="container editorial">
+        <div class="editorial__text">
+          <p class="kicker" data-reveal data-i18n="ed1.kicker">Data Engineering</p>
+          <h2 class="heading" data-reveal data-i18n="ed1.title">Des données brutes aux décisions.</h2>
+          <p class="body-copy" data-reveal data-i18n="ed1.text">Chez Atlas Copco, je transforme les données opérationnelles en <strong>insights actionnables</strong> : traitement de données sur Azure et Databricks, rapports Power BI, processus métier automatisés.</p>
+          <ul class="tools" data-reveal>
+            <li><span data-i18n="ed1.t1">Data engineering &amp; cloud</span><span>Azure · Databricks</span></li>
+            <li><span data-i18n="ed1.t2">BI &amp; analytics</span><span>Power BI · Excel</span></li>
+            <li><span data-i18n="ed1.t3">Automatisation &amp; low-code</span><span>Power Automate · Power Apps</span></li>
+            <li><span data-i18n="ed1.t4">Gestion de projet</span><span>Jira</span></li>
+          </ul>
+          <a class="text-link" href="experience.html" data-reveal data-i18n="ed1.link">Voir toutes les compétences</a>
+        </div>
+        <figure class="editorial__media" data-clip="right" style="margin:0">
+          <img loading="lazy" alt="" data-parallax src="https://images.pexels.com/photos/5203849/pexels-photo-5203849.jpeg?auto=compress&cs=tinysrgb&w=1600">
+          <span class="media-tag" data-i18n="ed1.tag">Atlas Copco · Frépillon (95)</span>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ================= EDITORIAL 2 : TERRAIN ================= -->
+    <section class="section" id="terrain" style="padding-top:0">
+      <div class="container editorial editorial--reverse">
+        <div class="editorial__text">
+          <p class="kicker" data-reveal data-i18n="ed2.kicker">Le terrain</p>
+          <h2 class="heading" data-reveal data-i18n="ed2.title">L'esprit d'équipe, en match comme en projet.</h2>
+          <p class="body-copy" data-reveal data-i18n="ed2.text">Jouer en Nationale 1 Élite tout en menant études et alternance demande <strong>discipline</strong> et <strong>résilience sous pression</strong>. La vision de jeu, elle, m'aide à lire un problème dans son ensemble avant d'agir.</p>
+          <a class="text-link" href="handball.html" data-reveal data-i18n="ed2.link">Mon histoire</a>
+        </div>
+        <figure class="editorial__media editorial__media--wide" data-clip="left" style="margin:0">
+          <img loading="lazy" alt="" data-parallax src="assets/img/handball/shoot-night.webp">
+          <span class="media-tag" data-i18n="ed2.tag">ACBB Handball · Arrière</span>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ================= PROJECTS ================= -->
+    <section class="section section--mist" id="projects">
+      <div class="container">
+        <div class="highlights__head">
+          <h2 class="heading" data-reveal data-i18n="proj.title">Projets sélectionnés.</h2>
+          <a class="text-link" href="projects.html" data-reveal data-i18n="proj.link">Tous les projets</a>
+        </div>
+        <div class="projects__grid">
+          <article class="project" data-reveal>
+            <div class="project__media"><img loading="lazy" alt="" src="https://images.pexels.com/photos/27798146/pexels-photo-27798146.jpeg?auto=compress&cs=tinysrgb&w=1200"></div>
+            <div class="project__body">
+              <p class="label label--launch" data-i18n="p1.label">Initiative étudiante · 2025</p>
+              <h3 class="project__title">WaterSafe</h3>
+              <p data-i18n="p1.text">Recherche, analyse de données environnementales et mobilisation de partenaires contre la pollution plastique en mer.</p>
+              <a class="text-link" href="projects.html#watersafe" data-i18n="p1.link">Découvrir le projet</a>
+            </div>
+          </article>
+          <article class="project" data-reveal>
+            <div class="project__media"><img loading="lazy" alt="" src="https://images.pexels.com/photos/38320074/pexels-photo-38320074.jpeg?auto=compress&cs=tinysrgb&w=1200"></div>
+            <div class="project__body">
+              <p class="label">React · Vite · i18next</p>
+              <h3 class="project__title" data-i18n="p2.title">Site web ITCO Niaga</h3>
+              <p data-i18n="p2.text">Refonte du site corporate d'une entreprise télécom &amp; infrastructures basée à Kuala Lumpur.</p>
+              <a class="text-link" href="https://itconiaga.com" target="_blank" rel="noopener" data-i18n="p2.link">Voir le site</a>
+            </div>
+          </article>
+          <article class="project" data-reveal>
+            <div class="project__media"><img loading="lazy" alt="" src="https://images.pexels.com/photos/6893890/pexels-photo-6893890.jpeg?auto=compress&cs=tinysrgb&w=1200"></div>
+            <div class="project__body">
+              <p class="label">RabbitMQ · Docker · GitHub</p>
+              <h3 class="project__title" data-i18n="p3.title">Salles de réhabilitation sportive</h3>
+              <p data-i18n="p3.text">Architecture distribuée en équipe : accès par QR-code, compte via fournisseur d'identité, réservation de créneaux avec liste d'attente.</p>
+              <a class="text-link" href="projects.html#rehab" data-i18n="p3.link">Découvrir le projet</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SKILLS MARQUEE ================= -->
+    <section class="marquee" id="skills" aria-label="Compétences">
+      <div class="container marquee__head">
+        <p class="kicker" data-reveal data-i18n="skills.kicker">Boîte à outils</p>
+      </div>
+      <div class="marquee__row" data-marquee="-1">
+        <span>Azure</span><span>Databricks</span><span>Power BI</span><span>Power Automate</span><span>Power Apps</span><span>Excel</span><span>Jira</span><span>Azure</span><span>Databricks</span><span>Power BI</span>
+      </div>
+      <div class="marquee__row" data-marquee="1">
+        <span>Data Engineering</span><span>Analytics</span><span>Reporting</span><span>RabbitMQ</span><span>Docker</span><span>React</span><span>GitHub</span><span>Data Engineering</span><span>Analytics</span>
+      </div>
+    </section>
+
+    <!-- ================= CTA ================= -->
+    <section class="section cta" id="contact" style="padding-top:0">
+      <div class="container">
+        <p class="kicker" data-reveal data-i18n="cta.kicker">Contact</p>
+        <h2 class="display" data-reveal data-i18n="cta.title">Parlons data.</h2>
+        <p class="cta__text" data-reveal data-i18n="cta.text">Ouvert à un CDI Data Engineer à partir de septembre 2027. Basé en région parisienne, mobile pour les bons projets.</p>
+        <div class="cta__actions" data-reveal>
+          <a class="btn btn--blue btn--lg magnetic" href="contact.html" data-i18n="cta.btn">Me contacter</a>
+          <a class="btn btn--outline btn--lg magnetic" href="https://www.linkedin.com/in/ethan-corcher-4b4594290/" target="_blank" rel="noopener">LinkedIn</a>
+          <!-- CV : dépose le PDF dans assets/cv/Ethan-Corcher-CV.pdf puis retire l'attribut « hidden » -->
+          <a class="btn btn--outline btn--lg magnetic" href="assets/cv/Ethan-Corcher-CV.pdf" download data-cv hidden data-i18n="cta.cv">Télécharger le CV</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__top">
+        <div>
+          <p class="footer__brand">Ethan Corcher</p>
+          <p data-i18n="footer.tagline">Data Engineer · Ingénieur SI · Handball N1</p>
+          <p data-i18n="footer.location">Région parisienne, France</p>
+        </div>
+        <div>
+          <h4 data-i18n="footer.nav">Navigation</h4>
+          <ul>
+            <li><a href="index.html" data-i18n="nav.home">Accueil</a></li>
+            <li><a href="about.html" data-i18n="nav.about">À propos</a></li>
+            <li><a href="projects.html" data-i18n="nav.projects">Projets</a></li>
+            <li><a href="experience.html" data-i18n="nav.journey">Parcours</a></li>
+          <li><a href="handball.html" data-i18n="nav.handball">Handball</a></li>
+            <li><a href="contact.html" data-i18n="nav.contact">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 data-i18n="footer.elsewhere">Ailleurs</h4>
+          <ul>
+            <li><a href="https://www.linkedin.com/in/ethan-corcher-4b4594290/" target="_blank" rel="noopener">LinkedIn</a></li>
+            <li><a href="https://github.com/Ethan-crh" target="_blank" rel="noopener">GitHub</a></li>
+            <li><a href="https://itconiaga.com" target="_blank" rel="noopener">itconiaga.com</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p data-i18n="footer.copy">© 2026 Ethan Corcher. Conçu et développé en région parisienne.</p>
+        <p data-i18n="footer.credits">Photos : Pexels (provisoires)</p>
+        <div class="lang" role="group" data-i18n-attr="aria-label:nav.lang" aria-label="Choisir la langue">
+          <button type="button" data-lang="fr" aria-pressed="true">FR</button>
+          <button type="button" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
+  <script src="assets/js/i18n.js?v=20"></script>
+  <script src="assets/js/main.js?v=8"></script>
+  <script src="assets/js/crop-tool.js?v=1"></script>
+</body>
+</html>

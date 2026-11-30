@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Contact — Ethan Corcher</title>
+  <meta name="description" content="Portfolio d'Ethan Corcher : Data Engineer en alternance chez Atlas Copco, élève ingénieur en Systèmes d'Information à l'EPISEN et handballeur de Nationale 1 Élite.">
+  <meta name="theme-color" content="#ffffff">
+  <meta property="og:title" content="Ethan Corcher — Data Engineer">
+  <meta property="og:description" content="Data Engineer · Ingénieur SI · Handball Nationale 1 Élite">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400..600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://images.pexels.com">
+
+  <link rel="stylesheet" href="assets/css/style.css?v=22">
+  <script>document.documentElement.classList.add("js");</script>
+</head>
+<body data-page="contact">
+  <a class="skip-link" href="#main" data-i18n="skip">Aller au contenu</a>
+
+  <!-- ================= NAV ================= -->
+  <header class="nav" id="nav">
+    <div class="container nav__inner">
+      <a class="nav__brand" href="index.html" aria-label="Ethan Corcher">
+        <span class="nav__mark" aria-hidden="true">EC</span>
+        <span>Ethan Corcher</span>
+      </a>
+      <nav aria-label="Principale">
+        <ul class="nav__links">
+          <li><a href="index.html" data-i18n="nav.home">Accueil</a></li>
+          <li><a href="about.html" data-i18n="nav.about">À propos</a></li>
+          <li><a href="projects.html" data-i18n="nav.projects">Projets</a></li>
+          <li><a href="experience.html" data-i18n="nav.journey">Parcours</a></li>
+          <li><a href="handball.html" data-i18n="nav.handball">Handball</a></li>
+          <li><a href="contact.html" aria-current="page" data-i18n="nav.contact">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="nav__actions">
+        <div class="lang" role="group" data-i18n-attr="aria-label:nav.lang" aria-label="Choisir la langue">
+          <button type="button" data-lang="fr" aria-pressed="true">FR</button>
+          <button type="button" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+        <a class="btn btn--blue magnetic" href="contact.html" data-i18n="nav.cta">Me contacter</a>
+        <button class="nav__burger" type="button" aria-expanded="false" aria-controls="mobile-menu" data-i18n-attr="aria-label:nav.menu" aria-label="Ouvrir le menu">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-menu" id="mobile-menu" aria-hidden="true">
+    <ul>
+      <li><a href="index.html" data-i18n="nav.home">Accueil</a></li>
+      <li><a href="about.html" data-i18n="nav.about">À propos</a></li>
+      <li><a href="projects.html" data-i18n="nav.projects">Projets</a></li>
+      <li><a href="experience.html" data-i18n="nav.journey">Parcours</a></li>
+          <li><a href="handball.html" data-i18n="nav.handball">Handball</a></li>
+      <li><a href="contact.html" data-i18n="nav.contact">Contact</a></li>
+    </ul>
+    <div class="mobile-menu__foot">
+      <div class="lang" role="group" data-i18n-attr="aria-label:nav.lang" aria-label="Choisir la langue">
+        <button type="button" data-lang="fr" aria-pressed="true">FR</button>
+        <button type="button" data-lang="en" aria-pressed="false">EN</button>
+      </div>
+      <a class="btn btn--blue" href="contact.html" data-i18n="nav.cta">Me contacter</a>
+    </div>
+  </div>
+
+  <main id="main" class="contact-page">
+
+    <!-- ================= PAGE HERO ================= -->
+    <section class="page-hero page-hero--compact">
+      <div class="container">
+        <p class="status-pill" data-intro><i></i><span data-i18n="ct.status">Disponible pour un CDI Data Engineer · sept. 2027</span></p>
+        <h1 class="page-hero__title" data-split data-i18n="ct.title">Écrivons la suite.</h1>
+        <p class="page-hero__lead" data-intro data-i18n="ct.lead">Une opportunité, un projet data ou simplement une question ? Écrivez-moi, je reviens vers vous.</p>
+      </div>
+    </section>
+
+    <!-- ================= FORMULAIRE + REQUÊTE ================= -->
+    <section class="contact">
+      <div class="container contact__grid">
+        <form class="cform" id="contactForm" novalidate data-intro>
+          <div class="cform__row">
+            <label class="field">
+              <span class="field__label" data-i18n="ct.f.name">Nom</span>
+              <input class="field__input" type="text" name="name" autocomplete="name" required data-key="name" data-i18n-attr="placeholder:ct.f.name.ph" placeholder="Prénom Nom">
+            </label>
+            <label class="field">
+              <span class="field__label">Email</span>
+              <input class="field__input" type="email" name="email" autocomplete="email" required data-key="email" data-i18n-attr="placeholder:ct.f.email.ph" placeholder="vous@entreprise.com">
+            </label>
+          </div>
+
+          <fieldset class="field field--choices">
+            <legend class="field__label" data-i18n="ct.f.subject">Sujet</legend>
+            <div class="choices">
+              <label class="choice"><input type="radio" name="subject" value="cdi" checked data-key="subject"><span data-i18n="ct.s1">Opportunité CDI</span></label>
+              <label class="choice"><input type="radio" name="subject" value="project" data-key="subject"><span data-i18n="ct.s2">Projet data</span></label>
+              <label class="choice"><input type="radio" name="subject" value="other" data-key="subject"><span data-i18n="ct.s3">Autre</span></label>
+            </div>
+          </fieldset>
+
+          <label class="field">
+            <span class="field__label">Message</span>
+            <textarea class="field__input field__input--area" name="message" rows="6" required data-key="message" data-i18n-attr="placeholder:ct.f.msg.ph" placeholder="Bonjour Ethan, …"></textarea>
+          </label>
+
+          <div class="cform__foot">
+            <button class="btn btn--blue btn--lg magnetic" type="submit" data-i18n="ct.f.send">Envoyer le message</button>
+            <p class="cform__note" id="formNote" role="status" aria-live="polite" data-i18n="ct.f.note">Votre messagerie s'ouvrira avec le message pré-rempli.</p>
+          </div>
+        </form>
+
+        <aside class="qcard reqcard" aria-hidden="true" data-intro>
+          <div class="qcard__bar"><span class="nb__dots"><i></i><i></i><i></i></span><span>request.json</span><span class="qcard__tag reqcard__method">POST /contact</span></div>
+          <div class="json reqjson">
+            <span class="json__line">{</span>
+            <span class="json__line" data-line="name">  <span class="jk">"name"</span>: <span class="jv" data-out="name">null</span>,</span>
+            <span class="json__line" data-line="email">  <span class="jk">"email"</span>: <span class="jv" data-out="email">null</span>,</span>
+            <span class="json__line" data-line="subject">  <span class="jk">"subject"</span>: <span class="jv" data-out="subject">"cdi"</span>,</span>
+            <span class="json__line" data-line="message">  <span class="jk">"message"</span>: <span class="jv" data-out="message">null</span>,</span>
+            <span class="json__line">  <span class="jk">"to"</span>: <span class="jv">"Ethan Corcher"</span>,</span>
+            <span class="json__line">  <span class="jk">"sent_at"</span>: <span class="jv" data-out="time">null</span></span>
+            <span class="json__line">}</span>
+          </div>
+          <div class="qcard__status reqcard__status"><span class="reqcard__dot"></span><span id="reqStatus" data-i18n="ct.r.idle">En attente de saisie…</span></div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ================= CANAUX ================= -->
+    <section class="section section--mist">
+      <div class="container">
+        <h2 class="heading" style="margin-bottom:clamp(28px,4vw,48px)" data-reveal data-i18n="ct.ch.title">Ou directement.</h2>
+        <div class="channels">
+          <div class="channel" data-reveal>
+            <span class="channel__k">Email</span>
+            <a class="channel__v" href="mailto:ethancorcher@gmail.com" data-email>ethancorcher@gmail.com</a>
+            <button class="btn btn--outline channel__btn" type="button" id="copyEmail" data-i18n="ct.ch.copy">Copier</button>
+          </div>
+          <a class="channel" href="https://www.linkedin.com/in/ethan-corcher-4b4594290/" target="_blank" rel="noopener" data-reveal>
+            <span class="channel__k">LinkedIn</span>
+            <span class="channel__v">in/ethan-corcher</span>
+            <span class="text-link" data-i18n="ct.ch.open">Ouvrir</span>
+          </a>
+          <a class="channel" href="https://github.com/Ethan-crh" target="_blank" rel="noopener" data-reveal>
+            <span class="channel__k">GitHub</span>
+            <span class="channel__v">Ethan-crh</span>
+            <span class="text-link" data-i18n="ct.ch.open">Ouvrir</span>
+          </a>
+          <!-- CV : dépose le PDF dans assets/cv/Ethan-Corcher-CV.pdf puis retire l'attribut « hidden » -->
+          <a class="channel" href="assets/cv/Ethan-Corcher-CV.pdf" download data-cv hidden data-reveal>
+            <span class="channel__k">CV</span>
+            <span class="channel__v">PDF</span>
+            <span class="text-link" data-i18n="ct.ch.dl">Télécharger</span>
+          </a>
+        </div>
+        <p class="contact__loc" data-reveal data-i18n="ct.loc">Basé en région parisienne, France · Français &amp; anglais (TOEIC 870/990)</p>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__top">
+        <div>
+          <p class="footer__brand">Ethan Corcher</p>
+          <p data-i18n="footer.tagline">Data Engineer · Ingénieur SI · Handball N1</p>
+          <p data-i18n="footer.location">Région parisienne, France</p>
+        </div>
+        <div>
+          <h4 data-i18n="footer.nav">Navigation</h4>
+          <ul>
+            <li><a href="index.html" data-i18n="nav.home">Accueil</a></li>
+            <li><a href="about.html" data-i18n="nav.about">À propos</a></li>
+            <li><a href="projects.html" data-i18n="nav.projects">Projets</a></li>
+            <li><a href="experience.html" data-i18n="nav.journey">Parcours</a></li>
+          <li><a href="handball.html" data-i18n="nav.handball">Handball</a></li>
+            <li><a href="contact.html" data-i18n="nav.contact">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 data-i18n="footer.elsewhere">Ailleurs</h4>
+          <ul>
+            <li><a href="https://www.linkedin.com/in/ethan-corcher-4b4594290/" target="_blank" rel="noopener">LinkedIn</a></li>
+            <li><a href="https://github.com/Ethan-crh" target="_blank" rel="noopener">GitHub</a></li>
+            <li><a href="https://itconiaga.com" target="_blank" rel="noopener">itconiaga.com</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p data-i18n="footer.copy">© 2026 Ethan Corcher. Conçu et développé en région parisienne.</p>
+        <p data-i18n="footer.credits">Photos : Pexels (provisoires)</p>
+        <div class="lang" role="group" data-i18n-attr="aria-label:nav.lang" aria-label="Choisir la langue">
+          <button type="button" data-lang="fr" aria-pressed="true">FR</button>
+          <button type="button" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
+  <script src="assets/js/i18n.js?v=20"></script>
+  <script src="assets/js/main.js?v=8"></script>
+  <script src="assets/js/crop-tool.js?v=1"></script>
+  <script src="assets/js/contact.js?v=2"></script>
+</body>
+</html>

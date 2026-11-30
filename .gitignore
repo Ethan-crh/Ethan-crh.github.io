@@ -1,0 +1,15 @@
+# Configuration locale de Claude Code (permissions, serveur de preview)
+.claude/
+
+# Notes de travail (pas destinées au site public)
+MEDIAS.md
+
+# Fichiers système
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Éditeurs
+.vscode/
+.idea/
+*.swp

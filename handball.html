@@ -1,0 +1,273 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Handball — Ethan Corcher</title>
+  <meta name="description" content="Portfolio d'Ethan Corcher : Data Engineer en alternance chez Atlas Copco, élève ingénieur en Systèmes d'Information à l'EPISEN et handballeur de Nationale 1 Élite.">
+  <meta name="theme-color" content="#ffffff">
+  <meta property="og:title" content="Ethan Corcher — Data Engineer">
+  <meta property="og:description" content="Data Engineer · Ingénieur SI · Handball Nationale 1 Élite">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400..600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://images.pexels.com">
+
+  <link rel="stylesheet" href="assets/css/style.css?v=22">
+  <script>document.documentElement.classList.add("js");</script>
+</head>
+<body data-page="handball">
+  <a class="skip-link" href="#main" data-i18n="skip">Aller au contenu</a>
+
+  <!-- ================= NAV ================= -->
+  <header class="nav" id="nav">
+    <div class="container nav__inner">
+      <a class="nav__brand" href="index.html" aria-label="Ethan Corcher">
+        <span class="nav__mark" aria-hidden="true">EC</span>
+        <span>Ethan Corcher</span>
+      </a>
+      <nav aria-label="Principale">
+        <ul class="nav__links">
+          <li><a href="index.html" data-i18n="nav.home">Accueil</a></li>
+          <li><a href="about.html" data-i18n="nav.about">À propos</a></li>
+          <li><a href="projects.html" data-i18n="nav.projects">Projets</a></li>
+          <li><a href="experience.html" data-i18n="nav.journey">Parcours</a></li>
+          <li><a href="handball.html" aria-current="page" data-i18n="nav.handball">Handball</a></li>
+          <li><a href="contact.html" data-i18n="nav.contact">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="nav__actions">
+        <div class="lang" role="group" data-i18n-attr="aria-label:nav.lang" aria-label="Choisir la langue">
+          <button type="button" data-lang="fr" aria-pressed="true">FR</button>
+          <button type="button" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+        <a class="btn btn--blue magnetic" href="contact.html" data-i18n="nav.cta">Me contacter</a>
+        <button class="nav__burger" type="button" aria-expanded="false" aria-controls="mobile-menu" data-i18n-attr="aria-label:nav.menu" aria-label="Ouvrir le menu">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-menu" id="mobile-menu" aria-hidden="true">
+    <ul>
+      <li><a href="index.html" data-i18n="nav.home">Accueil</a></li>
+      <li><a href="about.html" data-i18n="nav.about">À propos</a></li>
+      <li><a href="projects.html" data-i18n="nav.projects">Projets</a></li>
+      <li><a href="experience.html" data-i18n="nav.journey">Parcours</a></li>
+          <li><a href="handball.html" data-i18n="nav.handball">Handball</a></li>
+      <li><a href="contact.html" data-i18n="nav.contact">Contact</a></li>
+    </ul>
+    <div class="mobile-menu__foot">
+      <div class="lang" role="group" data-i18n-attr="aria-label:nav.lang" aria-label="Choisir la langue">
+        <button type="button" data-lang="fr" aria-pressed="true">FR</button>
+        <button type="button" data-lang="en" aria-pressed="false">EN</button>
+      </div>
+      <a class="btn btn--blue" href="contact.html" data-i18n="nav.cta">Me contacter</a>
+    </div>
+  </div>
+
+  <main id="main" class="hb-page">
+
+    <!-- ================= HERO PLEIN ÉCRAN ================= -->
+    <section class="hb-hero" id="hbHero">
+      <div class="hb-hero__frame">
+        <img class="hb-hero__img" src="assets/img/handball/hero-ball.webp" alt="Ethan Corcher, ballon tendu vers l'objectif, dans un gymnase">
+        <div class="hb-hero__shade"></div>
+        <div class="hb-hero__content">
+          <p class="kicker" data-intro data-i18n="hb.kicker">Handball · Nationale 1 Élite</p>
+          <h1 class="hb-hero__title" data-split data-i18n="hb.title">Le terrain.</h1>
+          <p class="hb-hero__lead" data-intro data-i18n="hb.lead">Arrière à l'ACBB Handball, champion de France de Nationale 3 et joueur de beach handball. Le haut niveau, en parallèle des études et de l'alternance.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= FICHE JOUEUR ================= -->
+    <section class="pcard" id="player">
+      <div class="pcard__pin container">
+        <div class="pcard__media">
+          <img class="pcard__img is-active" src="assets/img/handball/studio-arms.webp" alt="Portrait d'Ethan Corcher, bras croisés, maillot n°28">
+          <img class="pcard__img" src="assets/img/handball/studio-ball.webp" alt="Ethan Corcher, ballon en main">
+          <img class="pcard__img" src="assets/img/handball/studio-flex.webp" alt="Ethan Corcher, ballon levé">
+        </div>
+        <div class="pcard__steps">
+          <p class="kicker pcard__kicker" data-i18n="hb.p.kicker">Fiche joueur</p>
+          <article class="pstep is-active">
+            <p class="pstep__k" data-i18n="hb.p1.k">Poste</p>
+            <p class="pstep__v" data-i18n="hb.p1.v">Arrière</p>
+            <p class="pstep__d" data-i18n="hb.p1.d">Depuis cinq ans, après avoir débuté ailier gauche. Formé à l'ACBB, jusqu'au championnat de France -18 ans.</p>
+          </article>
+          <article class="pstep">
+            <p class="pstep__k" data-i18n="hb.p2.k">Niveau</p>
+            <p class="pstep__v">N1 Élite</p>
+            <p class="pstep__d" data-i18n="hb.p2.d">De retour à l'ACBB Handball (Boulogne-Billancourt) pour la saison 2026-27, après deux saisons à Levallois.</p>
+          </article>
+          <article class="pstep">
+            <p class="pstep__k" data-i18n="hb.p3.k">Palmarès</p>
+            <p class="pstep__v" data-i18n="hb.p3.v">Champion de France</p>
+            <p class="pstep__d" data-i18n="hb.p3.d">De Nationale 3, saison 2024-25, avec Levallois Sporting Club.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= PROGRESSION (graphique en marches) ================= -->
+    <section class="section section--mist" id="progression">
+      <div class="container">
+        <p class="kicker" data-reveal data-i18n="hb.g.kicker">Progression</p>
+        <h2 class="heading" style="margin:16px 0 clamp(32px,4vw,52px)" data-reveal data-i18n="hb.g.title">Une marche par saison.</h2>
+        <figure class="stepchart" data-reveal>
+          <svg viewBox="0 0 960 400" role="img" aria-label="Progression : Nationale 3 en 2024-25, Nationale 2 en 2025-26, Nationale 1 Élite en 2026-27">
+            <g class="stepchart__grid">
+              <path d="M120,300H920M120,200H920M120,100H920"/>
+            </g>
+            <text class="sc-level" x="100" y="304" text-anchor="end">N3</text>
+            <text class="sc-level" x="100" y="204" text-anchor="end">N2</text>
+            <text class="sc-level" x="100" y="104" text-anchor="end">N1 Élite</text>
+
+            <path class="stepchart__line" pathLength="1" d="M140,300H360V200H620V100H900"/>
+
+            <g class="sc-point"><circle cx="250" cy="300" r="9"/><text class="sc-note" x="250" y="276" text-anchor="middle" data-i18n="hb.g.n1">Champion de France</text></g>
+            <g class="sc-point"><circle cx="490" cy="200" r="9"/><text class="sc-note" x="490" y="176" text-anchor="middle">Levallois SC</text></g>
+            <g class="sc-point sc-point--now"><circle cx="760" cy="100" r="11"/><text class="sc-note" x="760" y="74" text-anchor="middle">ACBB Handball</text></g>
+
+            <text class="sc-season" x="250" y="360" text-anchor="middle">2024-25</text>
+            <text class="sc-season" x="490" y="360" text-anchor="middle">2025-26</text>
+            <text class="sc-season" x="760" y="360" text-anchor="middle">2026-27</text>
+          </svg>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ================= LE TITRE ================= -->
+    <section class="section title-sec" id="title">
+      <div class="container title-sec__grid">
+        <div class="title-sec__text">
+          <p class="label label--launch" data-reveal>2024-25</p>
+          <h2 class="display" data-reveal data-i18n="hb.t.title">Champions de France.</h2>
+          <p class="body-copy muted" data-reveal data-i18n="hb.t.text">Avec Levallois Sporting Club, une saison conclue par le titre de champion de France de Nationale 3, puis la montée en Nationale 2. Le genre de saison qui rappelle pourquoi on s'entraîne.</p>
+        </div>
+        <div class="collage">
+          <figure class="collage__a" data-speed="-6"><img loading="lazy" src="assets/img/handball/title-celebration.webp" alt="L'équipe de Levallois célèbre une victoire"></figure>
+          <figure class="collage__b" data-speed="8"><img loading="lazy" src="assets/img/handball/title-hug.webp" alt="Ethan Corcher, de dos, enlacé par ses coéquipiers"></figure>
+          <figure class="collage__c" data-speed="14"><img loading="lazy" src="assets/img/handball/keeper-hug.webp" alt="Ethan Corcher célèbre avec son gardien"></figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= EN MATCH (galerie parallaxe) ================= -->
+    <section class="section section--dark gallery-sec" id="gallery">
+      <div class="container">
+        <p class="kicker" data-reveal data-i18n="hb.m.kicker">En match</p>
+        <h2 class="heading" style="margin:16px 0 clamp(40px,5vw,64px)" data-reveal data-i18n="hb.m.title">Lire le jeu, puis frapper.</h2>
+      </div>
+      <div class="gallery">
+        <div class="gallery__col" data-col="-1">
+          <figure><img loading="lazy" src="assets/img/handball/jump-levallois.webp" alt="Tir en suspension sous le maillot de Levallois"></figure>
+          <figure><img loading="lazy" src="assets/img/handball/back-28.webp" alt="Ethan Corcher de dos, maillot Corcher 28"></figure>
+          <figure><img loading="lazy" src="assets/img/handball/shoot-night.webp" alt="Armé de tir, ballon levé"></figure>
+        </div>
+        <div class="gallery__col" data-col="1">
+          <figure><img loading="lazy" src="assets/img/handball/celebration.webp" alt="Ethan Corcher célèbre un but"></figure>
+          <figure><img loading="lazy" src="assets/img/handball/jump-night.webp" alt="Ethan Corcher en suspension, armé de tir"></figure>
+          <figure><img loading="lazy" src="assets/img/handball/acbb-clap.webp" alt="Ethan Corcher sous le maillot de l'ACBB, applaudissant"></figure>
+        </div>
+        <div class="gallery__col" data-col="-1">
+          <figure><img loading="lazy" src="assets/img/handball/jump-marolles.webp" alt="Tir en suspension"></figure>
+          <figure><img loading="lazy" src="assets/img/handball/jump-billy.webp" alt="Duel aérien face au gardien"></figure>
+          <figure><img loading="lazy" src="assets/img/handball/jump-levallois-2.webp" alt="Tir en suspension, deuxième angle"></figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= BEACH ================= -->
+    <section class="beach" id="beach">
+      <figure class="beach__hero" data-beach>
+        <img src="assets/img/handball/beach-dive-2.webp" loading="lazy" alt="Ethan Corcher plonge pour tirer, sur le sable">
+        <figcaption class="beach__caption">
+          <p class="kicker" data-i18n="hb.b.kicker">Beach handball</p>
+          <h2 class="display" data-i18n="hb.b.title">Sur le sable aussi.</h2>
+        </figcaption>
+      </figure>
+      <div class="container beach__body">
+        <p class="body-copy beach__lead" data-reveal data-i18n="hb.b.text">Sélectionné avec l'équipe d'Île-de-France pour un tournoi national de beach handball. Un autre jeu : plus aérien, plus explosif, joué pieds nus.</p>
+        <div class="beach__grid">
+          <figure class="beach__face" data-reveal><img loading="lazy" src="assets/img/handball/beach-face.webp" alt="Gros plan, le visage couvert de sable"></figure>
+          <figure data-reveal><img loading="lazy" src="assets/img/handball/beach-roar.webp" alt="Ethan Corcher exulte après un but"></figure>
+          <figure data-reveal><img loading="lazy" src="assets/img/handball/beach-shot.webp" alt="Tir en suspension sur le sable"></figure>
+          <figure class="beach__wide" data-reveal><img loading="lazy" src="assets/img/handball/beach-team.webp" alt="Photo d'équipe sur le terrain de beach handball"><span class="media-tag" data-i18n="hb.b.tag">Tournoi national · équipe Île-de-France</span></figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= DU TERRAIN À LA DATA ================= -->
+    <section class="bridge">
+      <figure class="bridge__img" data-clip="left"><img loading="lazy" src="assets/img/handball/huddle.webp" alt="Le collectif réuni avant un match"></figure>
+      <div class="container">
+        <p class="kicker" data-reveal data-i18n="hb.d.kicker">Du terrain à la data</p>
+        <h2 class="heading bridge__title" data-reveal data-i18n="hb.d.title">Les mêmes réflexes, un autre terrain.</h2>
+        <ul class="bridge__list">
+          <li data-reveal><span class="bridge__k" data-i18n="hb.d1.k">Vision de jeu</span><span class="bridge__arrow">→</span><span data-i18n="hb.d1.v">Lire un jeu de données dans son ensemble avant d'agir.</span></li>
+          <li data-reveal><span class="bridge__k" data-i18n="hb.d2.k">Pression du score</span><span class="bridge__arrow">→</span><span data-i18n="hb.d2.v">Rester lucide quand la deadline approche.</span></li>
+          <li data-reveal><span class="bridge__k" data-i18n="hb.d3.k">Collectif</span><span class="bridge__arrow">→</span><span data-i18n="hb.d3.v">Un projet data se gagne à plusieurs, comme un match.</span></li>
+        </ul>
+        <div class="cta__actions bridge__actions" data-reveal>
+          <a class="btn btn--blue btn--lg magnetic" href="experience.html" data-i18n="hb.d.btn">Mon parcours data</a>
+          <a class="btn btn--outline btn--lg magnetic" href="contact.html" data-i18n="cta.btn">Me contacter</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__top">
+        <div>
+          <p class="footer__brand">Ethan Corcher</p>
+          <p data-i18n="footer.tagline">Data Engineer · Ingénieur SI · Handball N1</p>
+          <p data-i18n="footer.location">Région parisienne, France</p>
+        </div>
+        <div>
+          <h4 data-i18n="footer.nav">Navigation</h4>
+          <ul>
+            <li><a href="index.html" data-i18n="nav.home">Accueil</a></li>
+            <li><a href="about.html" data-i18n="nav.about">À propos</a></li>
+            <li><a href="projects.html" data-i18n="nav.projects">Projets</a></li>
+            <li><a href="experience.html" data-i18n="nav.journey">Parcours</a></li>
+          <li><a href="handball.html" data-i18n="nav.handball">Handball</a></li>
+            <li><a href="contact.html" data-i18n="nav.contact">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 data-i18n="footer.elsewhere">Ailleurs</h4>
+          <ul>
+            <li><a href="https://www.linkedin.com/in/ethan-corcher-4b4594290/" target="_blank" rel="noopener">LinkedIn</a></li>
+            <li><a href="https://github.com/Ethan-crh" target="_blank" rel="noopener">GitHub</a></li>
+            <li><a href="https://itconiaga.com" target="_blank" rel="noopener">itconiaga.com</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p data-i18n="footer.copy">© 2026 Ethan Corcher. Conçu et développé en région parisienne.</p>
+        <p data-i18n="footer.credits">Photos : Pexels (provisoires)</p>
+        <div class="lang" role="group" data-i18n-attr="aria-label:nav.lang" aria-label="Choisir la langue">
+          <button type="button" data-lang="fr" aria-pressed="true">FR</button>
+          <button type="button" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
+  <script src="assets/js/i18n.js?v=20"></script>
+  <script src="assets/js/main.js?v=8"></script>
+  <script src="assets/js/crop-tool.js?v=1"></script>
+  <script src="assets/js/handball.js?v=2"></script>
+</body>
+</html>
