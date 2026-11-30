@@ -564,26 +564,37 @@ ul { margin: 0; padding: 0; list-style: none; }
 .hl-card {
   position: relative;
   flex: 0 0 auto;
-  width: min(76vw, 860px);
-  height: min(64vh, 620px);
-  min-height: 460px;
+  width: min(84vw, 560px);
   background: var(--color-gallery-white);
   border-radius: var(--radius-cards);
   overflow: hidden;
   isolation: isolate;
-  /* Texte en haut (zone blanche), image sur tout le reste de la carte : aucun chevauchement */
+  /* Texte en haut (zone blanche), image entière en bas, au format 3:2 des photos */
   display: flex; flex-direction: column;
 }
-.hl-card__text { flex: none; padding: clamp(28px, 3.4vw, 44px) clamp(28px, 3.4vw, 44px) clamp(20px, 2.4vw, 28px); max-width: 600px; }
+.hl-card__text { flex: none; padding: clamp(24px, 3vw, 40px) clamp(24px, 3vw, 40px) clamp(18px, 2vw, 24px); max-width: 600px; }
 .hl-card__text .feature-heading { margin: 10px 0 12px; }
 .hl-card__text p { color: var(--color-slate); }
 .hl-card__media {
-  position: relative; flex: 1 1 auto; min-height: 140px;
+  position: relative; flex: none; margin-top: auto;
+  aspect-ratio: 3 / 2;
   overflow: hidden;
 }
 .hl-card__media img {
-  position: absolute; inset: 0 -12%; width: 124%; max-width: none; height: 100%;
+  position: absolute; inset: 0; width: 100%; height: 100%;
   object-fit: cover;
+}
+/* Desktop : texte à gauche, image entière (3:2) à droite — la hauteur suit l'écran */
+@media (min-width: 768px) {
+  .hl-card {
+    --hl-h: clamp(300px, calc(100svh - 400px), 460px);
+    width: auto; min-height: var(--hl-h);
+    flex-direction: row;
+  }
+  .hl-card__text { width: clamp(300px, 27vw, 380px); max-width: none; padding: clamp(24px, 2.6vw, 36px); }
+  /* Image entière (3:2) à la hauteur prévue ; si le texte est plus haut (écran bas),
+     la carte s'allonge et l'image suit, plutôt que le texte ne déborde */
+  .hl-card__media { width: calc(var(--hl-h) * 1.5); aspect-ratio: auto; align-self: stretch; margin-top: 0; }
 }
 .hl-card--dark { background: var(--color-ink); color: #fff; }
 .hl-card--dark .hl-card__text p, .hl-card--dark .label { color: rgba(255,255,255,0.7); }
@@ -689,8 +700,17 @@ ul { margin: 0; padding: 0; list-style: none; }
   font-size: clamp(44px, 7vw, 104px);
   line-height: 1.12;
   letter-spacing: -0.025em;
-  will-change: transform;
 }
+/* Version interactive (construite par main.js) : piste en boucle, glissable */
+.marquee__row.is-live {
+  display: block;
+  cursor: grab;
+  touch-action: pan-y;          /* le doigt peut toujours faire défiler la page verticalement */
+  user-select: none; -webkit-user-select: none;
+}
+.marquee__row.is-dragging { cursor: grabbing; }
+.marquee__track { display: flex; width: max-content; will-change: transform; }
+.marquee__group { display: flex; gap: 0.5em; padding-right: 0.5em; flex: none; }
 .marquee__row span:nth-child(even) { color: var(--color-hairline-silver); }
 .marquee__head { margin-bottom: 40px; }
 
@@ -745,9 +765,8 @@ ul { margin: 0; padding: 0; list-style: none; }
     -webkit-overflow-scrolling: touch; scrollbar-width: none;
   }
   .highlights__viewport::-webkit-scrollbar { display: none; }
-  .hl-card { width: 84vw; height: 560px; min-height: 0; scroll-snap-align: center; }
+  .hl-card { width: 84vw; scroll-snap-align: center; }
   .hl-card__text p { font-size: 15px; line-height: 1.4; }
-  .hl-card__media img { inset: 0; width: 100%; }
   .playback { display: none; }
 
   .editorial, .editorial--reverse { grid-template-columns: 1fr; }

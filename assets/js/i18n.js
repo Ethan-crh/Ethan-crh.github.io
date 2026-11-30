@@ -48,7 +48,7 @@ window.I18N = {
     "hl3.text": "Refonte du site corporate avec l'équipe d'ingénieurs et appui aux initiatives business data.",
     "hl4.label": "Co-fondateur · Depuis nov. 2025",
     "hl4.title": "WaterSafe, contre la pollution marine.",
-    "hl4.text": "Une initiative étudiante : recherche, analyse des solutions existantes, échanges avec les acteurs du secteur et pistes data & tech.",
+    "hl4.text": "Une initiative étudiante : recherche, échanges avec les acteurs du secteur et pistes data & tech.",
     "hl5.label": "EPISEN · 2023 – 2027",
     "hl5.title": "Ingénieur SI en 2027.",
     "hl5.text": "Un cursus en apprentissage : génie logiciel, bases de données, programmation et systèmes d'information.",
@@ -68,7 +68,7 @@ window.I18N = {
     "ed1.t3": "Automatisation & low-code",
     "ed1.t4": "Gestion de projet",
     "ed1.link": "Voir toutes les compétences",
-    "ed1.tag": "Atlas Copco · Frépillon (95)",
+    "ed1.tag": "Power BI · Databricks",
 
     "ed2.kicker": "Le terrain",
     "ed2.title": "L'esprit d'équipe, en match comme en projet.",
@@ -101,7 +101,7 @@ window.I18N = {
     "footer.elsewhere": "Ailleurs",
     "footer.location": "Région parisienne, France",
     "footer.copy": "© 2026 Ethan Corcher. Conçu et développé en région parisienne.",
-    "footer.credits": "Photos : Pexels (provisoires)",
+    "footer.credits": "Certaines photos : Pexels",
 
     "about.kicker": "À propos",
     "about.title": "Rigueur, résilience, esprit d'équipe.",
@@ -426,7 +426,7 @@ window.I18N = {
     "hl3.text": "Redesigned the corporate website with the engineering team and supported business data initiatives.",
     "hl4.label": "Co-founder · Since Nov. 2025",
     "hl4.title": "WaterSafe, against marine pollution.",
-    "hl4.text": "A student initiative: research, analysis of existing solutions, talks with industry players and data & tech ideas.",
+    "hl4.text": "A student initiative: research, talks with industry players and data & tech ideas.",
     "hl5.label": "EPISEN · 2023 – 2027",
     "hl5.title": "IS Engineer in 2027.",
     "hl5.text": "A work-study engineering degree: software engineering, databases, programming and information systems.",
@@ -446,7 +446,7 @@ window.I18N = {
     "ed1.t3": "Automation & low-code",
     "ed1.t4": "Project management",
     "ed1.link": "See all skills",
-    "ed1.tag": "Atlas Copco · Frépillon, France",
+    "ed1.tag": "Power BI · Databricks",
 
     "ed2.kicker": "On the court",
     "ed2.title": "Team spirit, on the court and on every project.",
@@ -479,7 +479,7 @@ window.I18N = {
     "footer.elsewhere": "Elsewhere",
     "footer.location": "Paris area, France",
     "footer.copy": "© 2026 Ethan Corcher. Designed and built near Paris.",
-    "footer.credits": "Photos: Pexels (placeholders)",
+    "footer.credits": "Some photos: Pexels",
 
     "meta.title.about": "About — Ethan Corcher",
     "meta.description.about": "Journey, values and profile of Ethan Corcher: work-study Data Engineer at Atlas Copco, IS engineering student at EPISEN and National 1 Elite handball player.",

@@ -73,6 +73,115 @@
   function el_text(el, t) { if (el.textContent !== t) el.textContent = t; }
 
   /* -------------------------------------------------------
+     11. Marquee des compétences — boucle auto + glisser
+     Indépendant de GSAP : fonctionne aussi en mouvement réduit
+     (pas de défilement auto, mais glisser / trackpad restent actifs).
+     ------------------------------------------------------- */
+  function initMarquees() {
+    const SPEED = 45;      // px/s en défilement automatique
+    const FRICTION = 4;    // amortissement de l'élan après un lancer (par seconde)
+
+    $$("[data-marquee]").forEach((row) => {
+      const dir = parseFloat(row.dataset.marquee) < 0 ? -1 : 1;
+      const items = Array.from(row.children);
+      if (!items.length) return;
+
+      // Un "groupe" = un motif répétable. Nombre d'éléments pair pour garder l'alternance des couleurs.
+      const group = document.createElement("div");
+      group.className = "marquee__group";
+      items.forEach((el) => group.appendChild(el));
+      if (items.length % 2) items.forEach((el) => group.appendChild(el.cloneNode(true)));
+
+      const trackEl = document.createElement("div");
+      trackEl.className = "marquee__track";
+      trackEl.appendChild(group);
+      row.appendChild(trackEl);
+      row.classList.add("is-live");
+
+      let unit = 0;
+      const fill = () => {
+        while (trackEl.children.length > 1) trackEl.lastChild.remove();
+        unit = group.offsetWidth;
+        if (!unit) return;
+        const copies = Math.ceil((row.offsetWidth * 2) / unit) + 1;
+        for (let i = 0; i < copies; i++) {
+          const c = group.cloneNode(true);
+          c.setAttribute("aria-hidden", "true");
+          trackEl.appendChild(c);
+        }
+      };
+      fill();
+      if (document.fonts && document.fonts.ready) document.fonts.ready.then(fill);
+      window.addEventListener("resize", fill);
+
+      let x = -unit / 2, push = 0, dragging = false, hover = false, visible = true;
+      let speedNow = reduceMotion ? 0 : SPEED;
+      let lastX = 0, lastT = 0, prev = performance.now();
+
+      // Glisser (souris / doigt / stylet)
+      row.addEventListener("pointerdown", (e) => {
+        if (e.pointerType === "mouse" && e.button !== 0) return;
+        dragging = true; push = 0;
+        lastX = e.clientX; lastT = performance.now();
+        row.setPointerCapture(e.pointerId);
+        row.classList.add("is-dragging");
+      });
+      row.addEventListener("pointermove", (e) => {
+        if (!dragging) return;
+        const now = performance.now();
+        const dx = e.clientX - lastX;
+        x += dx;
+        push = dx / Math.max(1, now - lastT) * 1000;   // vitesse de lancer (px/s)
+        lastX = e.clientX; lastT = now;
+      });
+      const release = () => {
+        if (!dragging) return;
+        dragging = false;
+        if (performance.now() - lastT > 80) push = 0;  // lâché sans geste : pas d'élan
+        row.classList.remove("is-dragging");
+      };
+      row.addEventListener("pointerup", release);
+      row.addEventListener("pointercancel", release);
+
+      // Trackpad / molette horizontale (Maj + molette)
+      row.addEventListener("wheel", (e) => {
+        let dx = e.deltaX, dy = e.deltaY;
+        if (e.shiftKey && !dx) { dx = dy; dy = 0; }
+        if (Math.abs(dx) <= Math.abs(dy)) return;      // geste vertical : la page défile normalement
+        e.preventDefault();
+        x -= dx;
+        push = 0;
+      }, { passive: false });
+
+      // Ralentit au survol pour laisser lire
+      row.addEventListener("pointerenter", (e) => { if (e.pointerType === "mouse") hover = true; });
+      row.addEventListener("pointerleave", () => { hover = false; });
+
+      if ("IntersectionObserver" in window) {
+        new IntersectionObserver(([en]) => { visible = en.isIntersecting; }).observe(row);
+      }
+
+      const tick = (now) => {
+        const dt = Math.min(0.05, (now - prev) / 1000);
+        prev = now;
+        if (visible && unit) {
+          if (!dragging) {
+            const target = reduceMotion ? 0 : (hover ? SPEED * 0.25 : SPEED);
+            speedNow += (target - speedNow) * Math.min(1, dt * 3);
+            x += (speedNow * dir + push) * dt;
+            push *= Math.exp(-FRICTION * dt);
+          }
+          x = ((x % unit) + unit) % unit - unit;          // boucle sans fin dans [-unit, 0)
+          trackEl.style.transform = "translate3d(" + x.toFixed(2) + "px,0,0)";
+        }
+        requestAnimationFrame(tick);
+      };
+      requestAnimationFrame(tick);
+    });
+  }
+  initMarquees();
+
+  /* -------------------------------------------------------
      Fallback sans GSAP / mouvement réduit : dashboard final
      ------------------------------------------------------- */
   if (!hasGSAP || reduceMotion) {
@@ -307,12 +416,6 @@
         },
       },
     });
-    $$(".hl-card__media img", track).forEach((img) => {
-      gsap.fromTo(img, { xPercent: -7 }, {
-        xPercent: 7, ease: "none",
-        scrollTrigger: { trigger: img.closest(".hl-card"), containerAnimation: tween, start: "left right", end: "right left", scrub: true },
-      });
-    });
   });
 
   /* -------------------------------------------------------
@@ -346,17 +449,6 @@
         scrollTrigger: { trigger: fig, start: "top bottom", end: "bottom top", scrub: true },
       });
     }
-  });
-
-  /* -------------------------------------------------------
-     11. Marquee des compétences (lié au scroll)
-     ------------------------------------------------------- */
-  $$("[data-marquee]").forEach((row) => {
-    const dir = parseFloat(row.dataset.marquee);
-    gsap.fromTo(row, { xPercent: dir < 0 ? 0 : -28 }, {
-      xPercent: dir < 0 ? -28 : 0, ease: "none",
-      scrollTrigger: { trigger: "#skills", start: "top bottom", end: "bottom top", scrub: 0.8 },
-    });
   });
 
   /* -------------------------------------------------------
