@@ -248,7 +248,6 @@
       gsap.timeline({ delay: 0.15, onComplete: () => loader.remove() })
         .to(e, { strokeDashoffset: 0, duration: 0.8, ease: "power2.inOut" })
         .to(c, { strokeDashoffset: 0, duration: 0.7, ease: "power2.inOut" }, "-=0.3")
-        .set(e, { strokeLinecap: "square" })
         .from(dot, { y: -40, opacity: 0, duration: 0.6, ease: "bounce.out" })
         .add(() => {
           root.classList.remove("ec-boot");
@@ -500,7 +499,8 @@
      ------------------------------------------------------- */
   $$("[data-clip]").forEach((fig) => {
     const fromRight = fig.dataset.clip === "right";
-    const img = fig.querySelector("img");
+    // Pas de parallaxe (zoom) sur les vraies captures d'écran : elles restent entières
+    const img = fig.querySelector("img:not(.browser__view--shot img)");
     gsap.fromTo(fig,
       { clipPath: fromRight ? "inset(0% 0% 0% 40% round 28px)" : "inset(0% 40% 0% 0% round 28px)", x: fromRight ? 80 : -80 },
       { clipPath: "inset(0% 0% 0% 0% round 28px)", x: 0, ease: "power2.out",

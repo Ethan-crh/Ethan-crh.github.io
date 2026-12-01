@@ -788,7 +788,7 @@ ul { margin: 0; padding: 0; list-style: none; }
 }
 .footer a.footer__wordmark:hover { color: var(--brand-ink); text-decoration: none; }
 .footer__copy { display: inline-flex; align-items: center; gap: 10px; }
-.footer__mono { width: 26px; flex: none; color: var(--brand-ink); }
+.footer__mono { width: 36px; flex: none; color: var(--brand-ink); }
 
 /* Loader : le monogramme se trace (1re visite de la session) */
 html.ec-boot { background: var(--brand-paper); }
@@ -1079,6 +1079,7 @@ a.rtable__row:hover::after { opacity: 1; transform: translateY(-30%); }
 .browser__view { position: relative; aspect-ratio: 16 / 10; overflow: hidden; }
 /* Vraie capture d'écran : affichée entière, sans recadrage ni parallaxe */
 .browser__view--shot { aspect-ratio: 1600 / 765; }
+.browser__view--169 { aspect-ratio: 16 / 9; }
 .browser__view--shot img { position: static; width: 100%; height: auto; }
 
 /* Schémas animés */
@@ -1098,6 +1099,9 @@ a.rtable__row:hover::after { opacity: 1; transform: translateY(-30%); }
 .viz .node .layer--bronze { fill: #e8b48c; }
 .viz .node .layer--silver { fill: #d1d1d6; }
 .viz .node .layer--gold { fill: #e9dca0; }
+.viz .node .layer--sea { fill: #a9d4f5; }
+.viz .node .layer--todo { fill: transparent; stroke: #6e6e73; stroke-width: 1.5; stroke-dasharray: 5 5; }
+.viz .t-layer-todo { font-size: 12.5px; font-weight: 600; fill: #a1a1a6; }
 .viz .edge { fill: none; stroke: #c7c7cc; stroke-width: 1.5; }
 .viz .flows circle { fill: var(--color-pricing-blue); }
 .viz .flows .flow--back { fill: var(--color-launch-orange); }

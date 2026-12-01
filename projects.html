@@ -25,7 +25,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400..600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
   <link rel="preconnect" href="https://images.pexels.com">
 
-  <link rel="stylesheet" href="assets/css/style.css?v=31">
+  <link rel="stylesheet" href="assets/css/style.css?v=33">
   <script>(function (d) { d.classList.add("js");
     // Loader du logo : une fois par session, jamais en mouvement réduit
     try { if (!sessionStorage.getItem("ec-intro") && !matchMedia("(prefers-reduced-motion: reduce)").matches) {
@@ -109,7 +109,9 @@
             <a class="rtable__row" role="row" href="#atlas"><span>01</span><span data-i18n="pp.r1.n">Data &amp; automatisation</span><span>Atlas Copco</span><span>Azure · Databricks · Power BI</span></a>
             <a class="rtable__row" role="row" href="#watersafe"><span>02</span><span>WaterSafe</span><span data-i18n="pp.r2.c">Initiative étudiante</span><span data-i18n="pp.r2.s">Recherche · Data</span></a>
             <a class="rtable__row" role="row" href="#itco"><span>03</span><span data-i18n="pp.r3.n">Site web ITCO Niaga</span><span>Kuala Lumpur</span><span>React · Vite · i18next</span></a>
-            <a class="rtable__row" role="row" href="#rehab"><span>04</span><span data-i18n="pp.r4.n">Salles de réhabilitation</span><span data-i18n="pp.r4.c">EPISEN · équipe</span><span>RabbitMQ · Docker · GitHub</span></a>
+            <a class="rtable__row" role="row" href="#rehab"><span>04</span><span>Episport</span><span data-i18n="pp.r4.c">EPISEN · équipe</span><span>RabbitMQ · Docker · k3s</span></a>
+            <a class="rtable__row" role="row" href="#hypoxie"><span>05</span><span data-i18n="pp.r5.n">Prédiction des zones mortes</span><span data-i18n="pp.r5.c">Mémoire ING3</span><span>Python · LangGraph · Copernicus</span></a>
+            <a class="rtable__row" role="row" href="#campus"><span>06</span><span>CampusConnect</span><span data-i18n="pp.r6.c">EPISEN · équipe de 4</span><span>Spring Boot · PostgreSQL · React</span></a>
           </div>
           <div class="qcard__status"><span class="ok">✓</span> <span data-i18n="pp.rows">4 lignes · 9 ms · cliquez sur une ligne</span></div>
         </div>
@@ -120,7 +122,7 @@
     <section class="case" id="atlas">
       <div class="container case__grid">
         <div class="case__text">
-          <p class="case__num" data-reveal>01 / 04</p>
+          <p class="case__num" data-reveal>01 / 06</p>
           <p class="label label--launch" data-reveal data-i18n="pp.c1.label">Alternance · Depuis sept. 2024</p>
           <h2 class="heading" data-reveal data-i18n="pp.c1.title">Data &amp; automatisation chez Atlas Copco.</h2>
           <p class="body-copy muted" data-reveal data-i18n="pp.c1.text">Je transforme les données opérationnelles en insights actionnables : traitement et préparation des données sur Azure et Databricks, dashboards et rapports Power BI, automatisation de processus métier avec Power Automate et Power Apps.</p>
@@ -176,21 +178,21 @@
     <section class="case case--reverse" id="watersafe">
       <div class="container case__grid">
         <div class="case__text">
-          <p class="case__num" data-reveal>02 / 04</p>
+          <p class="case__num" data-reveal>02 / 06</p>
           <p class="label" data-reveal data-i18n="pp.c2.label">Co-fondateur · Depuis nov. 2025</p>
           <h2 class="heading" data-reveal>WaterSafe.</h2>
-          <p class="body-copy muted" data-reveal data-i18n="pp.c2.text">Une initiative étudiante contre la pollution marine liée aux déchets plastiques : recherche, analyse des solutions existantes, échanges avec les acteurs du secteur et exploration de solutions basées sur la data et la technologie.</p>
+          <p class="body-copy muted" data-reveal data-i18n="pp.c2.text">Une initiative étudiante contre la pollution marine liée aux déchets plastiques : recherche, analyse des solutions existantes, échanges avec les acteurs du secteur et exploration de solutions basées sur la data et la technologie. J'ai aussi conçu et développé le site de l'association.</p>
           <ul class="tools" data-reveal>
             <li><span data-i18n="pp.k.role">Rôle</span><span data-i18n="pp.c2.role">Co-fondateur</span></li>
             <li><span data-i18n="pp.k.axes">Axes</span><span data-i18n="pp.c2.axes">Recherche · Analyse de données · Partenariats</span></li>
+            <li><span data-i18n="pp.c2.site">Site web</span><span>React · Vite · i18next · Netlify</span></li>
           </ul>
-          <!-- LIEN : remplace par l'URL de WaterSafe quand elle existe -->
           <p class="case__note" data-reveal data-i18n="pp.c2.note">Lien à venir.</p>
         </div>
-        <div class="case__media">
-          <figure class="photo" data-clip="left"><img loading="lazy" alt="" data-parallax src="https://images.pexels.com/photos/27798146/pexels-photo-27798146.jpeg?auto=compress&cs=tinysrgb&w=1600"><span class="media-tag" data-i18n="pp.c2.tag1">Le constat</span></figure>
-          <figure class="photo photo--wide" data-clip="left"><img loading="lazy" alt="" data-parallax src="https://images.pexels.com/photos/9341932/pexels-photo-9341932.jpeg?auto=compress&cs=tinysrgb&w=1600"><span class="media-tag" data-i18n="pp.c2.tag2">L'objectif</span></figure>
-        </div>
+        <figure class="browser" data-clip="left">
+          <div class="browser__bar"><span class="nb__dots"><i></i><i></i><i></i></span><span class="browser__url">Watersafe</span></div>
+          <div class="browser__view browser__view--shot browser__view--169"><img loading="lazy" alt="Page d'accueil du site de l'association Watersafe" width="1600" height="900" src="assets/img/watersafe-site.webp"></div>
+        </figure>
       </div>
     </section>
 
@@ -198,7 +200,7 @@
     <section class="case" id="itco">
       <div class="container case__grid">
         <div class="case__text">
-          <p class="case__num" data-reveal>03 / 04</p>
+          <p class="case__num" data-reveal>03 / 06</p>
           <p class="label" data-reveal data-i18n="pp.c3.label">Stage international · Juin – Juil. 2026</p>
           <h2 class="heading" data-reveal data-i18n="pp.c3.title">Site web ITCO Niaga.</h2>
           <p class="body-copy muted" data-reveal data-i18n="pp.c3.text">Refonte et amélioration du site corporate d'une entreprise télécom &amp; infrastructures à Kuala Lumpur, avec l'équipe d'ingénieurs. En parallèle : appui aux initiatives business data et exploration de nouvelles opportunités commerciales.</p>
@@ -219,13 +221,14 @@
     <section class="case case--reverse" id="rehab">
       <div class="container case__grid">
         <div class="case__text">
-          <p class="case__num" data-reveal>04 / 04</p>
+          <p class="case__num" data-reveal>04 / 06</p>
           <p class="label" data-reveal data-i18n="pp.c4.label">EPISEN · Projet d'équipe</p>
-          <h2 class="heading" data-reveal data-i18n="pp.c4.title">Gestion de salles de réhabilitation sportive.</h2>
-          <p class="body-copy muted" data-reveal data-i18n="pp.c4.text">Projet d'architecture distribuée mené en équipe : accès aux salles par QR-code, création de compte via un fournisseur d'identité et réservation de créneaux avec liste d'attente.</p>
+          <h2 class="heading" data-reveal data-i18n="pp.c4.title">Episport, salles de réhabilitation sportive.</h2>
+          <p class="body-copy muted" data-reveal data-i18n="pp.c4.text">Plateforme de salles de sport menée en équipe : accès par QR-code, comptes via un fournisseur d'identité, réservation de créneaux avec liste d'attente et abonnements. Côté infrastructure, le déploiement est automatisé avec Ansible : machines virtuelles vCenter, cluster Kubernetes k3s et base PostgreSQL.</p>
           <ul class="tools" data-reveal>
             <li><span>Architecture</span><span data-i18n="pp.c4.arch">Distribuée, orientée messages</span></li>
             <li><span>Stack</span><span>RabbitMQ · Docker · GitHub</span></li>
+            <li><span>Infra</span><span>Ansible · vCenter · k3s · PostgreSQL</span></li>
           </ul>
           <!-- DÉPÔT : remplace l'URL du profil par celle du dépôt du projet si elle est publique -->
           <a class="text-link" href="https://github.com/Ethan-crh" target="_blank" rel="noopener" data-reveal data-i18n="pp.c4.note">Voir mon GitHub</a>
@@ -255,14 +258,113 @@
               <circle r="4" class="flow--back"><animateMotion dur="1.6s" begin="1.1s" repeatCount="indefinite"><mpath href="#b1r"/></animateMotion></circle>
               <circle r="4" class="flow--back"><animateMotion dur="1.6s" begin="0.2s" repeatCount="indefinite"><mpath href="#b3r"/></animateMotion></circle>
             </g>
-            <text x="360" y="452" text-anchor="middle" class="t-caption" data-i18n="pp.d.cap2">Schéma simplifié · services conteneurisés</text>
+            <text x="360" y="452" text-anchor="middle" class="t-caption" data-i18n="pp.d.cap2">Schéma simplifié · services conteneurisés sur k3s</text>
+          </svg>
+        </figure>
+      </div>
+    </section>
+
+
+    <!-- ================= 05 · MÉMOIRE : ZONES MORTES ================= -->
+    <section class="case" id="hypoxie">
+      <div class="container case__grid">
+        <div class="case__text">
+          <p class="case__num" data-reveal>05 / 06</p>
+          <p class="label label--launch" data-reveal data-i18n="pp.c5.label">Mémoire ING3 · En cours</p>
+          <h2 class="heading" data-reveal data-i18n="pp.c5.title">Prédire les zones mortes en mer.</h2>
+          <p class="body-copy muted" data-reveal data-i18n="pp.c5.text">Anticiper les épisodes d'hypoxie (manque d'oxygène) dans l'estuaire du Changjiang, en mer de Chine orientale. Un pipeline de cinq agents orchestrés avec LangGraph collecte les données océanographiques Copernicus Marine, les nettoie, prédit l'oxygène dissous, détecte les anomalies et restitue les résultats.</p>
+          <ul class="tools" data-reveal>
+            <li><span data-i18n="pp.k.approach">Approche</span><span data-i18n="pp.c5.approach">Multi-agents · séries temporelles</span></li>
+            <li><span data-i18n="pp.k.models">Modèles</span><span>GRU · LSTM · Transformer</span></li>
+            <li><span>Stack</span><span>Python · LangGraph · xarray · Copernicus Marine</span></li>
+          </ul>
+          <p class="case__note" data-reveal data-i18n="pp.c5.note">En cours : l'agent de collecte fonctionne, les quatre suivants sont en développement.</p>
+        </div>
+        <figure class="viz" data-clip="right" aria-label="Schéma du pipeline multi-agents">
+          <svg viewBox="0 0 720 480" role="img">
+            <path class="edge" id="h1" pathLength="1" d="M200,240 L248,240"/>
+            <path class="edge" id="h2" pathLength="1" d="M488,240 C514,240 510,172 536,172"/>
+            <path class="edge" id="h3" pathLength="1" d="M488,240 C514,240 510,308 536,308"/>
+
+            <g class="node"><rect x="24" y="196" width="176" height="88" rx="14"/><text x="112" y="232" text-anchor="middle" class="t-strong">Copernicus Marine</text><text x="112" y="252" text-anchor="middle" class="t-sub" data-i18n="pp.d.h_src">O₂ dissous · température</text></g>
+
+            <g class="node node--dark">
+              <rect x="248" y="40" width="240" height="400" rx="20"/>
+              <text x="368" y="74" text-anchor="middle" class="t-strong">LangGraph</text>
+              <rect class="layer layer--sea" x="272" y="92" width="192" height="44" rx="10"/><text x="368" y="119" text-anchor="middle" class="t-layer" data-i18n="pp.d.h1">1 · Collecte</text>
+              <rect class="layer layer--todo" x="272" y="148" width="192" height="44" rx="10"/><text x="368" y="175" text-anchor="middle" class="t-layer-todo" data-i18n="pp.d.h2">2 · Prétraitement</text>
+              <rect class="layer layer--todo" x="272" y="204" width="192" height="44" rx="10"/><text x="368" y="231" text-anchor="middle" class="t-layer-todo" data-i18n="pp.d.h3">3 · Prédiction (GRU)</text>
+              <rect class="layer layer--todo" x="272" y="260" width="192" height="44" rx="10"/><text x="368" y="287" text-anchor="middle" class="t-layer-todo" data-i18n="pp.d.h4">4 · Anomalies</text>
+              <rect class="layer layer--todo" x="272" y="316" width="192" height="44" rx="10"/><text x="368" y="343" text-anchor="middle" class="t-layer-todo" data-i18n="pp.d.h5">5 · Restitution</text>
+              <text x="368" y="404" text-anchor="middle" class="t-sub-dark">Python · xarray</text>
+            </g>
+
+            <g class="node"><rect x="536" y="136" width="160" height="72" rx="14"/><text x="616" y="166" text-anchor="middle" class="t-strong" data-i18n="pp.d.h_o1">Alerte hypoxie</text><text x="616" y="186" text-anchor="middle" class="t-sub">O₂ &lt; 2 mg/L</text></g>
+            <g class="node"><rect x="536" y="272" width="160" height="72" rx="14"/><text x="616" y="302" text-anchor="middle" class="t-strong">Dashboard</text><text x="616" y="322" text-anchor="middle" class="t-sub" data-i18n="pp.d.h_o2">Rapport et suivi</text></g>
+
+            <g class="flows">
+              <circle r="4"><animateMotion dur="1.6s" repeatCount="indefinite"><mpath href="#h1"/></animateMotion></circle>
+              <circle r="4"><animateMotion dur="2s" begin="0.6s" repeatCount="indefinite"><mpath href="#h2"/></animateMotion></circle>
+              <circle r="4"><animateMotion dur="2s" begin="1.2s" repeatCount="indefinite"><mpath href="#h3"/></animateMotion></circle>
+            </g>
+            <text x="360" y="468" text-anchor="middle" class="t-caption" data-i18n="pp.d.cap3">Plein : opérationnel · pointillés : en développement</text>
+          </svg>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ================= 06 · CAMPUSCONNECT ================= -->
+    <section class="case case--reverse" id="campus">
+      <div class="container case__grid">
+        <div class="case__text">
+          <p class="case__num" data-reveal>06 / 06</p>
+          <p class="label" data-reveal data-i18n="pp.c6.label">EPISEN · ING2 · 2025 – 2026</p>
+          <h2 class="heading" data-reveal>CampusConnect.</h2>
+          <p class="body-copy muted" data-reveal data-i18n="pp.c6.text">Une application de campus développée à quatre en méthode agile : carte interactive des salles, qualité de l'air mesurée par capteurs et offres de stage classées par compatibilité. Ma partie : relever et contrôler les données des salles, les normaliser, calculer un score énergétique, le stocker dans PostgreSQL et l'afficher dans l'interface.</p>
+          <ul class="tools" data-reveal>
+            <li><span data-i18n="pp.k.role">Rôle</span><span data-i18n="pp.c6.role">Score énergétique des salles</span></li>
+            <li><span data-i18n="pp.k.method">Méthode</span><span data-i18n="pp.c6.method">Agile · user stories · intégration continue</span></li>
+            <li><span>Stack</span><span>Java · Spring Boot · PostgreSQL · React · Jenkins</span></li>
+          </ul>
+        </div>
+        <figure class="viz" data-clip="left" aria-label="Schéma de l'application CampusConnect">
+          <svg viewBox="0 0 720 480" role="img">
+            <path class="edge" id="k1" pathLength="1" d="M200,150 C232,150 232,240 264,240"/>
+            <path class="edge" id="k2" pathLength="1" d="M200,330 C232,330 232,240 264,240"/>
+            <path class="edge" id="k3" pathLength="1" d="M464,240 C500,240 492,144 528,144"/>
+            <path class="edge" id="k4" pathLength="1" d="M464,240 L528,240"/>
+            <path class="edge" id="k5" pathLength="1" d="M464,240 C500,240 492,336 528,336"/>
+
+            <g class="node"><rect x="32" y="118" width="168" height="64" rx="14"/><text x="116" y="146" text-anchor="middle" class="t-strong" data-i18n="pp.d.k_s1">Capteurs</text><text x="116" y="166" text-anchor="middle" class="t-sub" data-i18n="pp.d.k_s1b">Température · humidité</text></g>
+            <g class="node"><rect x="32" y="298" width="168" height="64" rx="14"/><text x="116" y="326" text-anchor="middle" class="t-strong" data-i18n="pp.d.k_s2">Relevés des salles</text><text x="116" y="346" text-anchor="middle" class="t-sub" data-i18n="pp.d.k_s2b">Saisie et contrôle</text></g>
+
+            <g class="node node--dark">
+              <rect x="264" y="112" width="200" height="256" rx="20"/>
+              <text x="364" y="146" text-anchor="middle" class="t-strong">Spring Boot</text>
+              <rect class="layer layer--silver" x="292" y="172" width="144" height="40" rx="10"/><text x="364" y="197" text-anchor="middle" class="t-layer">API REST</text>
+              <rect class="layer layer--sea" x="292" y="226" width="144" height="40" rx="10"/><text x="364" y="251" text-anchor="middle" class="t-layer" data-i18n="pp.d.k_mid">Calcul des scores</text>
+              <rect class="layer layer--gold" x="292" y="280" width="144" height="40" rx="10"/><text x="364" y="305" text-anchor="middle" class="t-layer">PostgreSQL</text>
+              <text x="364" y="348" text-anchor="middle" class="t-sub-dark">Java · JPA</text>
+            </g>
+
+            <g class="node"><rect x="528" y="112" width="168" height="64" rx="14"/><text x="612" y="140" text-anchor="middle" class="t-strong" data-i18n="pp.d.k_o1">Carte du campus</text><text x="612" y="160" text-anchor="middle" class="t-sub" data-i18n="pp.d.k_o1b">Salles et étages</text></g>
+            <g class="node"><rect x="528" y="208" width="168" height="64" rx="14"/><text x="612" y="236" text-anchor="middle" class="t-strong" data-i18n="pp.d.k_o2">Score énergétique</text><text x="612" y="256" text-anchor="middle" class="t-sub" data-i18n="pp.d.k_o2b">Ma partie</text></g>
+            <g class="node"><rect x="528" y="304" width="168" height="64" rx="14"/><text x="612" y="332" text-anchor="middle" class="t-strong" data-i18n="pp.d.k_o3">Offres de stage</text><text x="612" y="352" text-anchor="middle" class="t-sub" data-i18n="pp.d.k_o3b">Score de compatibilité</text></g>
+
+            <g class="flows">
+              <circle r="4"><animateMotion dur="2.2s" repeatCount="indefinite"><mpath href="#k1"/></animateMotion></circle>
+              <circle r="4"><animateMotion dur="2.2s" begin="1.1s" repeatCount="indefinite"><mpath href="#k2"/></animateMotion></circle>
+              <circle r="4"><animateMotion dur="2.2s" begin="0.4s" repeatCount="indefinite"><mpath href="#k3"/></animateMotion></circle>
+              <circle r="4"><animateMotion dur="2.2s" begin="0.8s" repeatCount="indefinite"><mpath href="#k4"/></animateMotion></circle>
+              <circle r="4"><animateMotion dur="2.2s" begin="1.6s" repeatCount="indefinite"><mpath href="#k5"/></animateMotion></circle>
+            </g>
+            <text x="360" y="444" text-anchor="middle" class="t-caption" data-i18n="pp.d.cap4">Schéma simplifié · front React</text>
           </svg>
         </figure>
       </div>
     </section>
 
     <!-- ================= À VENIR ================= -->
-    <!-- AUTRES PROJETS : duplique un bloc <section class="case"> ci-dessus (ex. TV Tracker, projet NoSQL) -->
     <section class="section section--mist">
       <div class="container next">
         <p class="label label--launch" data-reveal data-i18n="pp.next.label">En cours d'ajout</p>
@@ -316,7 +418,7 @@
         </div>
       </div>
       <div class="footer__bottom">
-        <p class="footer__copy"><svg class="ec footer__mono" viewBox="10 22 88 56" aria-hidden="true" focusable="false"><g fill="none" stroke="currentColor" stroke-width="8" stroke-linecap="square"><path class="ec-e" d="M38 30H16V70H38M16 50H32"/><path class="ec-c" d="M80.9 34.7A20 20 0 1 0 80.9 65.3" stroke-linecap="butt"/></g><circle class="ec-dot" cx="90" cy="70" r="5"/></svg><span data-i18n="footer.copy">© 2026 Ethan Corcher. Conçu et développé en région parisienne.</span></p>
+        <p class="footer__copy"><svg class="ec footer__mono" viewBox="8 30 84 40" aria-hidden="true" focusable="false"><g fill="none" stroke="currentColor" stroke-width="9" stroke-linecap="butt"><path class="ec-e" d="M14 50H40A13 13 0 1 0 36.96 58.36"/><path class="ec-c" d="M73.19 40.81A13 13 0 1 0 73.19 59.19"/></g><circle class="ec-dot" cx="85" cy="63" r="5"/></svg><span data-i18n="footer.copy">© 2026 Ethan Corcher. Conçu et développé en région parisienne.</span></p>
         <p data-i18n="footer.credits">Certaines photos : Pexels</p>
         <div class="lang" role="group" data-i18n-attr="aria-label:nav.lang" aria-label="Choisir la langue">
           <button type="button" data-lang="fr" aria-pressed="true">FR</button>
@@ -329,8 +431,8 @@
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
   <script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
-  <script src="assets/js/i18n.js?v=25"></script>
-  <script src="assets/js/main.js?v=11"></script>
+  <script src="assets/js/i18n.js?v=26"></script>
+  <script src="assets/js/main.js?v=13"></script>
   <script src="assets/js/crop-tool.js?v=1"></script>
   <script src="assets/js/projects.js?v=1"></script>
 </body>
