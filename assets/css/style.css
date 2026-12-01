@@ -1077,6 +1077,9 @@ a.rtable__row:hover::after { opacity: 1; transform: translateY(-30%); }
   border-radius: 9999px; padding: 4px 40px;
 }
 .browser__view { position: relative; aspect-ratio: 16 / 10; overflow: hidden; }
+/* Vraie capture d'écran : affichée entière, sans recadrage ni parallaxe */
+.browser__view--shot { aspect-ratio: 1600 / 765; }
+.browser__view--shot img { position: static; width: 100%; height: auto; }
 
 /* Schémas animés */
 .viz { margin: 0; border-radius: var(--radius-images); background: var(--color-studio-mist); overflow: hidden; }
