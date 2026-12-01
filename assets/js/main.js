@@ -10,6 +10,17 @@
   const canHover = window.matchMedia("(hover: hover) and (pointer: fine)").matches;
   const hasGSAP = !!(window.gsap && window.ScrollTrigger);
 
+  // Lien de réservation (Cal.com, Calendly…) : une fois créé, coller l'URL ici.
+  // Tous les boutons « Réserver un appel » pointeront alors vers l'agenda.
+  const BOOKING_URL = "";
+  if (BOOKING_URL) {
+    $$('a[href^="contact.html?offre=appel"]').forEach((a) => {
+      a.href = BOOKING_URL;
+      a.target = "_blank";
+      a.rel = "noopener";
+    });
+  }
+
   if ("scrollRestoration" in history) history.scrollRestoration = "manual";
   window.scrollTo(0, 0);
 
@@ -180,6 +191,49 @@
     });
   }
   initMarquees();
+
+  /* -------------------------------------------------------
+     Carrousel de projets (accueil) : flèches + clavier,
+     le défilement lui-même reste natif (doigt, trackpad).
+     ------------------------------------------------------- */
+  function initProjectCarousel() {
+    const track = $("#pcar");
+    if (!track) return;
+    const btns = $$("[data-pcar]");
+    const step = () => {
+      const card = track.querySelector(".project");
+      const gap = parseFloat(getComputedStyle(track).columnGap) || 0;
+      return card ? card.getBoundingClientRect().width + gap : track.clientWidth;
+    };
+    const update = () => {
+      const max = track.scrollWidth - track.clientWidth - 2;
+      btns.forEach((b) => {
+        b.disabled = b.dataset.pcar === "-1" ? track.scrollLeft <= 2 : track.scrollLeft >= max;
+      });
+    };
+    // Index visé : plusieurs clics rapides s'additionnent au lieu de repartir de la position en cours
+    let target = null, settle = 0;
+    const go = (dir) => {
+      const s = step();
+      const last = Math.round((track.scrollWidth - track.clientWidth) / s);
+      const from = target === null ? Math.round(track.scrollLeft / s) : target;
+      target = Math.max(0, Math.min(last, from + dir));
+      track.scrollTo({ left: target * s, behavior: reduceMotion ? "auto" : "smooth" });
+      clearTimeout(settle);
+      settle = setTimeout(() => { target = null; }, 700);
+    };
+    btns.forEach((b) => b.addEventListener("click", () => go(+b.dataset.pcar)));
+    track.addEventListener("keydown", (e) => {
+      if (e.key === "ArrowRight" || e.key === "ArrowLeft") {
+        e.preventDefault();
+        go(e.key === "ArrowRight" ? 1 : -1);
+      }
+    });
+    track.addEventListener("scroll", update, { passive: true });
+    window.addEventListener("resize", update);
+    update();
+  }
+  initProjectCarousel();
 
   /* -------------------------------------------------------
      Fallback sans GSAP / mouvement réduit : dashboard final

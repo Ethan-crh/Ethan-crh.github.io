@@ -9,6 +9,10 @@
   // Adresse email publique (utilisée partout sur cette page)
   const CONTACT_EMAIL = "ethancorcher@gmail.com";
 
+  // Envoi direct (Formspree ou Web3Forms) : coller ici l'URL du formulaire,
+  // ex. "https://formspree.io/f/xxxxxxx". Vide = ouverture de la messagerie.
+  const FORM_ENDPOINT = "";
+
   const $ = (s, c = document) => c.querySelector(s);
   const $$ = (s, c = document) => Array.from(c.querySelectorAll(s));
   const t = (key, fallback) => {
@@ -132,10 +136,31 @@
     const subject = "[Portfolio] " + subjectLabel + " — " + data.get("name");
     const body = data.get("message") + "\n\n— " + data.get("name") + " (" + data.get("email") + ")";
     setOut("time", new Date().toISOString().slice(0, 19));
-    statusEl.textContent = t("ct.r.sent", "Ouverture de votre messagerie…");
-    note.textContent = t("ct.f.ok", "Votre messagerie s'ouvre : il ne reste qu'à cliquer sur Envoyer.");
-    note.className = "cform__note is-ok";
-    window.location.href = "mailto:" + CONTACT_EMAIL + "?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(body);
+
+    const openMail = () => {
+      statusEl.textContent = t("ct.r.sent", "Ouverture de votre messagerie…");
+      note.textContent = t("ct.f.ok", "Votre messagerie s'ouvre : il ne reste qu'à cliquer sur Envoyer.");
+      note.className = "cform__note is-ok";
+      window.location.href = "mailto:" + CONTACT_EMAIL + "?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(body);
+    };
+    if (!FORM_ENDPOINT) { openMail(); return; }
+
+    data.set("_subject", subject);
+    data.set("subject", subjectLabel);
+    const btn = $('[type="submit"]', form);
+    if (btn) btn.disabled = true;
+    statusEl.textContent = t("ct.r.sending", "Envoi en cours…");
+    fetch(FORM_ENDPOINT, { method: "POST", body: data, headers: { Accept: "application/json" } })
+      .then((r) => {
+        if (!r.ok) throw new Error(r.status);
+        statusEl.textContent = t("ct.r.done", "200 OK · message envoyé");
+        note.textContent = t("ct.f.sent", "Merci ! Votre message est bien parti : je vous réponds sous 48 h ouvrées.");
+        note.className = "cform__note is-ok";
+        form.reset();
+        render();
+      })
+      .catch(openMail)
+      .finally(() => { if (btn) btn.disabled = false; });
   });
   $$("[required]", form).forEach((el) => el.addEventListener("input", () => el.removeAttribute("aria-invalid")));
 

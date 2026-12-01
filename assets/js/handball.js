@@ -9,7 +9,6 @@
 
   const $ = (s, c = document) => c.querySelector(s);
   const $$ = (s, c = document) => Array.from(c.querySelectorAll(s));
-  const mm = gsap.matchMedia();
 
   /* -------------------------------------------------------
      1. Hero : la photo plein écran se rétracte en carte arrondie
@@ -24,25 +23,6 @@
     .to(".hb-hero__img", { scale: 1, ease: "none", duration: 1 }, 0)
     .to(".hb-hero__content", { y: -60, opacity: 0, ease: "power1.in", duration: 0.6 }, 0.1)
     .to(".hb-hero__shade", { opacity: 0.15, duration: 1 }, 0);
-
-  /* -------------------------------------------------------
-     2. Fiche joueur : 3 étapes épinglées (desktop)
-     ------------------------------------------------------- */
-  const imgs = $$(".pcard__img");
-  const steps = $$(".pstep");
-  function setStep(i) {
-    imgs.forEach((im, j) => im.classList.toggle("is-active", j === i));
-    steps.forEach((s, j) => s.classList.toggle("is-active", j === i));
-  }
-  mm.add("(min-width: 768px)", () => {
-    setStep(0);
-    const st = ScrollTrigger.create({
-      trigger: ".pcard__pin", start: "top top", end: "+=" + window.innerHeight * 1.8,
-      pin: true, anticipatePin: 1,
-      onUpdate: (self) => setStep(Math.min(steps.length - 1, Math.floor(self.progress * steps.length))),
-    });
-    return () => st.kill();
-  });
 
   /* -------------------------------------------------------
      3. Graphique en marches : la ligne monte, les points s'allument
