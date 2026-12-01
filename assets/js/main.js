@@ -185,7 +185,7 @@
      Fallback sans GSAP / mouvement réduit : dashboard final
      ------------------------------------------------------- */
   if (!hasGSAP || reduceMotion) {
-    document.documentElement.classList.remove("js");
+    document.documentElement.classList.remove("js", "ec-boot");
     initMobileMenu(null);
     return;
   }
@@ -216,6 +216,50 @@
   initMobileMenu(lenis);
 
   /* -------------------------------------------------------
+     3b. Loader du logo — le E puis le C se tracent, le point tombe.
+     Seulement à la 1re page vue de la session (classe "ec-boot" posée dans le <head>).
+     Les intros des pages attendent loaderDone pour démarrer.
+     ------------------------------------------------------- */
+  const loaderDone = (function runLoader() {
+    const root = document.documentElement;
+    if (!root.classList.contains("ec-boot")) return Promise.resolve();
+    try { sessionStorage.setItem("ec-intro", "1"); } catch (e) { /* navigation privée */ }
+    // Le monogramme vient du pied de page (le menu n'affiche que le wordmark)
+    const brandSvg = $(".footer__mono");
+    if (!brandSvg) { root.classList.remove("ec-boot"); return Promise.resolve(); }
+
+    const loader = document.createElement("div");
+    loader.className = "loader";
+    loader.setAttribute("aria-hidden", "true");
+    const mono = brandSvg.cloneNode(true);
+    mono.classList.remove("footer__mono");
+    loader.appendChild(mono);
+    document.body.prepend(loader);
+    if (lenis) lenis.stop();
+
+    const e = $(".ec-e", loader), c = $(".ec-c", loader), dot = $(".ec-dot", loader);
+    [e, c].forEach((p) => {
+      const len = p.getTotalLength();
+      // bouts plats pendant le tracé, sinon les bouts carrés restent visibles à 0
+      gsap.set(p, { strokeDasharray: len, strokeDashoffset: len, strokeLinecap: "butt" });
+    });
+
+    return new Promise((resolve) => {
+      gsap.timeline({ delay: 0.15, onComplete: () => loader.remove() })
+        .to(e, { strokeDashoffset: 0, duration: 0.8, ease: "power2.inOut" })
+        .to(c, { strokeDashoffset: 0, duration: 0.7, ease: "power2.inOut" }, "-=0.3")
+        .set(e, { strokeLinecap: "square" })
+        .from(dot, { y: -40, opacity: 0, duration: 0.6, ease: "bounce.out" })
+        .add(() => {
+          root.classList.remove("ec-boot");
+          if (lenis && !$(".hero__stage")) lenis.start();   // l'accueil gère lui-même le scroll pendant son intro
+          resolve();
+        }, "+=0.2")
+        .to(loader, { yPercent: -100, duration: 0.9, ease: "expo.inOut" }, "<");
+    });
+  })();
+
+  /* -------------------------------------------------------
      4. Intro — le pipeline s'écrit et se lance
      ------------------------------------------------------- */
   // Découpe les titres en mots / lettres
@@ -224,6 +268,12 @@
     el.innerHTML = words
       .map((w) => '<span class="word">' + w.split("").map((c) => '<span class="char">' + c + "</span>").join("") + "</span>")
       .join(" ");
+    // Wordmark : le point final garde sa couleur signal
+    if (el.classList.contains("wordmark")) {
+      const chars = el.querySelectorAll(".char");
+      const last = chars[chars.length - 1];
+      if (last && last.textContent === ".") last.classList.add("wordmark__dot");
+    }
   }
   $$("[data-split]").forEach(splitEl);
 
@@ -274,6 +324,17 @@
       document.documentElement.style.overflow = "";
       if (lenis) lenis.start();
     }, 1.6);
+  intro.pause();
+  loaderDone.then(() => intro.play());
+
+  // Passage de relais : le grand wordmark du hero s'efface au scroll, celui du menu apparaît
+  const navWord = $(".nav__brand .wordmark");
+  if (navWord) {
+    gsap.fromTo(navWord, { opacity: 0, y: -8 }, {
+      opacity: 1, y: 0, ease: "none",
+      scrollTrigger: { start: 20, end: 220, scrub: true },
+    });
+  }
 
   /* -------------------------------------------------------
      5. Plongée dans la donnée — scroll épinglé
@@ -355,12 +416,13 @@
   } else {
     /* Intro des pages intérieures */
     gsap.set("[data-intro]", { y: 24 });
-    gsap.timeline({ defaults: { ease: "expo.out" } })
+    const pageIntro = gsap.timeline({ defaults: { ease: "expo.out" }, paused: true })
       .from(nav, { yPercent: -100, duration: 1.2 }, 0.1)
       .fromTo("[data-split] .char",
         { yPercent: 115, opacity: 0, filter: "blur(14px)" },
         { yPercent: 0, opacity: 1, filter: "blur(0px)", duration: 1.3, stagger: 0.022 }, 0.2)
       .to("[data-intro]", { opacity: 1, y: 0, duration: 1.2, stagger: 0.08 }, 0.4);
+    loaderDone.then(() => pageIntro.play());
   }
 
   /* -------------------------------------------------------

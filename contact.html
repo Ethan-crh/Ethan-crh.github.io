@@ -16,15 +16,21 @@
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Ethan Corcher, Data Engineer — portfolio">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="favicon.ico?v=2" sizes="32x32">
+  <link rel="icon" href="assets/favicon.svg?v=2" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png?v=2">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400..600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400..600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
   <link rel="preconnect" href="https://images.pexels.com">
 
-  <link rel="stylesheet" href="assets/css/style.css?v=28">
-  <script>document.documentElement.classList.add("js");</script>
+  <link rel="stylesheet" href="assets/css/style.css?v=30">
+  <script>(function (d) { d.classList.add("js");
+    // Loader du logo : une fois par session, jamais en mouvement réduit
+    try { if (!sessionStorage.getItem("ec-intro") && !matchMedia("(prefers-reduced-motion: reduce)").matches) {
+      d.classList.add("ec-boot"); setTimeout(function () { d.classList.remove("ec-boot"); }, 6000); } } catch (e) {}
+  })(document.documentElement);</script>
 </head>
 <body data-page="contact">
   <a class="skip-link" href="#main" data-i18n="skip">Aller au contenu</a>
@@ -33,8 +39,7 @@
   <header class="nav" id="nav">
     <div class="container nav__inner">
       <a class="nav__brand" href="index.html" aria-label="Ethan Corcher">
-        <span class="nav__mark" aria-hidden="true">EC</span>
-        <span>Ethan Corcher</span>
+        <span class="wordmark" aria-hidden="true">ethan corcher<span class="wordmark__dot">.</span></span>
       </a>
       <nav aria-label="Principale">
         <ul class="nav__links">
@@ -181,7 +186,7 @@
     <div class="container">
       <div class="footer__top">
         <div>
-          <p class="footer__brand">Ethan Corcher</p>
+          <a class="footer__wordmark wordmark" href="index.html" aria-label="Ethan Corcher">ethan<br>corcher<span class="wordmark__dot" aria-hidden="true">.</span></a>
           <p data-i18n="footer.tagline">Data Engineer · Ingénieur SI · Handball N1</p>
           <p data-i18n="footer.location">Région parisienne, France</p>
         </div>
@@ -207,7 +212,7 @@
         </div>
       </div>
       <div class="footer__bottom">
-        <p data-i18n="footer.copy">© 2026 Ethan Corcher. Conçu et développé en région parisienne.</p>
+        <p class="footer__copy"><svg class="ec footer__mono" viewBox="10 22 88 56" aria-hidden="true" focusable="false"><g fill="none" stroke="currentColor" stroke-width="8" stroke-linecap="square"><path class="ec-e" d="M38 30H16V70H38M16 50H32"/><path class="ec-c" d="M80.9 34.7A20 20 0 1 0 80.9 65.3" stroke-linecap="butt"/></g><circle class="ec-dot" cx="90" cy="70" r="5"/></svg><span data-i18n="footer.copy">© 2026 Ethan Corcher. Conçu et développé en région parisienne.</span></p>
         <p data-i18n="footer.credits">Certaines photos : Pexels</p>
         <div class="lang" role="group" data-i18n-attr="aria-label:nav.lang" aria-label="Choisir la langue">
           <button type="button" data-lang="fr" aria-pressed="true">FR</button>
@@ -221,7 +226,7 @@
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
   <script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
   <script src="assets/js/i18n.js?v=25"></script>
-  <script src="assets/js/main.js?v=9"></script>
+  <script src="assets/js/main.js?v=11"></script>
   <script src="assets/js/crop-tool.js?v=1"></script>
   <script src="assets/js/contact.js?v=3"></script>
 </body>
