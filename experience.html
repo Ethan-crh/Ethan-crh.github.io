@@ -25,7 +25,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400..600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
   <link rel="preconnect" href="https://images.pexels.com">
 
-  <link rel="stylesheet" href="assets/css/style.css?v=44">
+  <link rel="stylesheet" href="assets/css/style.css?v=47">
   <script>(function (d) { d.classList.add("js");
     // Loader du logo : une fois par session, jamais en mouvement réduit
     try { if (!sessionStorage.getItem("ec-intro") && !matchMedia("(prefers-reduced-motion: reduce)").matches) {
@@ -106,31 +106,38 @@
       <div class="container">
         <div class="gantt-head">
           <h2 class="feature-heading" data-reveal data-i18n="xp.g.title">Vue d'ensemble, 2021 → 2027.</h2>
-          <ul class="legend-list" data-reveal>
-            <li><i class="c-edu"></i><span data-i18n="xp.g.l1">Formation</span></li>
-            <li><i class="c-pro"></i><span data-i18n="xp.g.l2">Entreprise</span></li>
-            <li><i class="c-eng"></i><span data-i18n="xp.g.l3">Engagement &amp; sport</span></li>
-          </ul>
         </div>
         <div class="gantt-scroll">
-          <div class="gantt" id="gantt">
-            <div class="gantt__axis">
-              <span class="gantt__label"></span>
-              <div class="gantt__track">
-                <span class="tick" style="--m:4">2022</span><span class="tick" style="--m:16">2023</span><span class="tick" style="--m:28">2024</span>
-                <span class="tick" style="--m:40">2025</span><span class="tick" style="--m:52">2026</span><span class="tick" style="--m:64">2027</span>
-              </div>
+        <div class="lanes" id="gantt">
+          <div class="lane">
+            <p class="lane__name"><i class="c-edu"></i><span data-i18n="xp.g.l1">Formation</span></p>
+            <div class="lane__tracks">
+              <div class="ltrack"><div class="litem" style="--s:0;--e:10"><p class="glabel"><b>PASS</b><small>Paris Cité</small></p><span class="gbar c-edu"></span></div><div class="litem" style="--s:12;--e:22"><p class="glabel"><b data-i18n="xp.g.r2">Licence</b><small data-i18n="xp.g.r2s">Physique · UPEC</small></p><span class="gbar c-edu"></span></div><div class="litem" style="--s:24;--e:62.5"><p class="glabel"><b data-i18n="xp.g.r3">Ingénieur SI · EPISEN</b><small data-i18n="xp.g.r3s">2023 – 2027</small></p><span class="gbar c-edu"></span></div><span class="lbar lbar--future" style="--s:62.5;--e:70"></span></div>
             </div>
-            <div class="gantt__row"><span class="gantt__label"><b>PASS</b><small>Université Paris Cité</small></span><div class="gantt__track"><span class="gbar c-edu" style="--s:0;--e:10"></span></div></div>
-            <div class="gantt__row"><span class="gantt__label"><b data-i18n="xp.g.r2">Licence Sciences Physiques</b><small>UPEC</small></span><div class="gantt__track"><span class="gbar c-edu" style="--s:12;--e:22"></span></div></div>
-            <div class="gantt__row"><span class="gantt__label"><b data-i18n="xp.g.r3">Ingénieur SI · EPISEN</b><small data-i18n="xp.g.r3s">2023 – 2027</small></span><div class="gantt__track"><span class="gbar c-edu" style="--s:24;--e:62.5"></span><span class="gbar gbar--future c-edu" style="--s:62.5;--e:70"></span></div></div>
-            <div class="gantt__row"><span class="gantt__label"><b>Capgemini</b><small data-i18n="xp.g.r5s">Stage · cybersécurité</small></span><div class="gantt__track"><span class="gbar c-pro" style="--s:34;--e:36"></span></div></div>
-            <div class="gantt__row"><span class="gantt__label"><b>Atlas Copco</b><small data-i18n="xp.g.r6s">Data Engineer</small></span><div class="gantt__track"><span class="gbar c-pro" style="--s:36;--e:62.5"></span></div></div>
-            <div class="gantt__row"><span class="gantt__label"><b>WaterSafe</b><small data-i18n="xp.g.r7s">Co-fondateur</small></span><div class="gantt__track"><span class="gbar c-eng" style="--s:50;--e:62.5"></span></div></div>
-            <div class="gantt__row"><span class="gantt__label"><b>ITCO Niaga</b><small data-i18n="xp.g.r8s">Stage · Kuala Lumpur</small></span><div class="gantt__track"><span class="gbar c-pro" style="--s:57;--e:59"></span></div></div>
-            <div class="gantt__row"><span class="gantt__label"><b>ACBB Handball</b><small>Nationale 1 Élite</small></span><div class="gantt__track"><span class="gbar c-eng" style="--s:59;--e:62.5"></span></div></div>
-            <div class="gantt__today" style="--m:62.5"><span data-i18n="xp.g.today">Aujourd'hui</span></div>
           </div>
+          <div class="lane">
+            <p class="lane__name"><i class="c-pro"></i><span data-i18n="xp.g.l2">Entreprise</span></p>
+            <div class="lane__tracks">
+              <div class="ltrack"><div class="litem" style="--s:36;--e:62.5"><p class="glabel"><b>Atlas Copco</b><small data-i18n="xp.g.r6s">Data Engineer</small></p><span class="gbar c-pro"></span></div></div>
+              <div class="ltrack"><div class="litem" style="--s:34;--e:36"><p class="glabel"><b>Capgemini</b><small data-i18n="xp.g.r5s">Stage · cybersécurité</small></p><span class="gbar c-pro"></span></div><div class="litem" style="--s:57;--e:59"><p class="glabel"><b>ITCO Niaga</b><small data-i18n="xp.g.r8s">Stage · Kuala Lumpur</small></p><span class="gbar c-pro"></span></div></div>
+            </div>
+          </div>
+          <div class="lane">
+            <p class="lane__name"><i class="c-eng"></i><span data-i18n="xp.g.l3">Engagement &amp; sport</span></p>
+            <div class="lane__tracks">
+              <div class="ltrack"><div class="litem" style="--s:50;--e:62.5"><p class="glabel"><b>WaterSafe</b><small data-i18n="xp.g.r7s">Co-fondateur</small></p><span class="gbar c-eng"></span></div></div>
+              <div class="ltrack"><div class="litem" style="--s:59;--e:62.5"><p class="glabel"><b>ACBB Handball</b><small>Nationale 1 Élite</small></p><span class="gbar c-eng"></span></div></div>
+            </div>
+          </div>
+          <div class="lane lane--axis">
+            <span></span>
+            <div class="laxis">
+              <span class="tick" style="--m:4">2022</span><span class="tick" style="--m:16">2023</span><span class="tick" style="--m:28">2024</span>
+              <span class="tick" style="--m:40">2025</span><span class="tick" style="--m:52">2026</span><span class="tick" style="--m:64">2027</span>
+            </div>
+          </div>
+          <div class="gantt__today" style="--m:62.5"><span data-i18n="xp.g.today">Aujourd'hui</span></div>
+        </div>
         </div>
       </div>
     </section>
@@ -356,9 +363,9 @@
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
   <script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
-  <script src="assets/js/i18n.js?v=28"></script>
+  <script src="assets/js/i18n.js?v=30"></script>
   <script src="assets/js/main.js?v=16"></script>
   <script src="assets/js/crop-tool.js?v=1"></script>
-  <script src="assets/js/experience.js?v=3"></script>
+  <script src="assets/js/experience.js?v=5"></script>
 </body>
 </html>

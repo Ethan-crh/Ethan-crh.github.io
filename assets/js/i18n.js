@@ -479,7 +479,7 @@ window.I18N = {
     "xp.g.l2": "Entreprise",
     "xp.g.l3": "Engagement &amp; sport",
     "xp.g.l4": "Jobs étudiants",
-    "xp.g.r2": "Licence Sciences Physiques",
+    "xp.g.r2": "Licence",
     "xp.g.r3": "Ingénieur SI · EPISEN",
     "xp.g.r3s": "2023 – 2027",
     "xp.g.r5s": "Stage · cybersécurité",
@@ -627,7 +627,8 @@ window.I18N = {
     "p4.text": "Cinq agents IA orchestrés avec LangGraph pour anticiper le manque d'oxygène dans un estuaire, à partir des données Copernicus Marine.",
     "p4.link": "Découvrir le projet",
     "p5.text": "Une application de campus développée en équipe : carte des salles, qualité de l'air mesurée par capteurs et score énergétique.",
-    "p5.link": "Découvrir le projet"
+    "p5.link": "Découvrir le projet",
+    "xp.g.r2s": "Physique · UPEC"
   },
 
   en: {
@@ -1107,7 +1108,7 @@ window.I18N = {
     "xp.g.l2": "Companies",
     "xp.g.l3": "Commitment &amp; sport",
     "xp.g.l4": "Student jobs",
-    "xp.g.r2": "BSc Physical Sciences",
+    "xp.g.r2": "Bachelor",
     "xp.g.r3": "IS Engineering · EPISEN",
     "xp.g.r3s": "2023 – 2027",
     "xp.g.r5s": "Internship · cybersecurity",
@@ -1253,7 +1254,8 @@ window.I18N = {
     "p4.text": "Five AI agents orchestrated with LangGraph to anticipate oxygen depletion in an estuary, using Copernicus Marine data.",
     "p4.link": "Discover the project",
     "p5.text": "A campus app built as a team: room map, sensor-based air quality and an energy score.",
-    "p5.link": "Discover the project"
+    "p5.link": "Discover the project",
+    "xp.g.r2s": "Physics · UPEC"
   }
 };
 

@@ -22,6 +22,7 @@
   if (gantt) {
     gsap.timeline({ scrollTrigger: { trigger: gantt, start: "top 85%", end: "bottom 90%", scrub: 0.8 } })
       .to($$(".gbar", gantt), { scaleX: 1, stagger: 0.12, duration: 0.6, ease: "power2.out" })
+      .to($$(".glabel", gantt), { opacity: 1, stagger: 0.1, duration: 0.3 }, "-=0.5")
       .to(".gantt__today", { scaleY: 1, duration: 0.4, ease: "power2.out" }, "-=0.3")
       .to(".gantt__today span", { opacity: 1, duration: 0.2 }, "-=0.1");
   }
