@@ -25,7 +25,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400..600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
   <link rel="preconnect" href="https://images.pexels.com">
 
-  <link rel="stylesheet" href="assets/css/style.css?v=47">
+  <link rel="stylesheet" href="assets/css/style.css?v=48">
   <script>(function (d) { d.classList.add("js");
     // Loader du logo : une fois par session, jamais en mouvement réduit
     try { if (!sessionStorage.getItem("ec-intro") && !matchMedia("(prefers-reduced-motion: reduce)").matches) {
@@ -92,6 +92,11 @@
         <p class="status-pill" data-intro><i></i><span data-i18n="ct.status">Disponible pour des missions freelance</span></p>
         <h1 class="page-hero__title" data-split data-i18n="ct.title">Parlons de votre projet.</h1>
         <p class="page-hero__lead" data-intro data-i18n="ct.lead">Un dashboard à construire, des données à fiabiliser, un process à automatiser ou un site à refaire ? Décrivez-moi votre besoin, je vous réponds rapidement.</p>
+        <ul class="ct-promises" data-intro>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span data-i18n="ct.p1">Réponse sous 48 h ouvrées</span></li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span data-i18n="ct.p2">Devis gratuit, prix fixe</span></li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span data-i18n="ct.p3">Premier appel de 30 min offert</span></li>
+        </ul>
       </div>
     </section>
 
@@ -110,6 +115,23 @@
             </label>
           </div>
 
+          <div class="cform__row">
+            <label class="field">
+              <span class="field__label"><span data-i18n="ct.f.org">Structure</span> <em class="field__opt" data-i18n="ct.f.opt">facultatif</em></span>
+              <input class="field__input" type="text" name="organisation" autocomplete="organization" data-i18n-attr="placeholder:ct.f.org.ph" placeholder="Entreprise, association, club…">
+            </label>
+            <label class="field">
+              <span class="field__label"><span data-i18n="ct.f.budget">Budget indicatif</span> <em class="field__opt" data-i18n="ct.f.opt">facultatif</em></span>
+              <select class="field__input field__select" name="budget">
+                <option value="" data-i18n="ct.b0">Je ne sais pas encore</option>
+                <option value="lt500" data-i18n="ct.b1">Moins de 500 €</option>
+                <option value="500-1500" data-i18n="ct.b2">500 à 1 500 €</option>
+                <option value="1500-3000" data-i18n="ct.b3">1 500 à 3 000 €</option>
+                <option value="gt3000" data-i18n="ct.b4">Plus de 3 000 €</option>
+              </select>
+            </label>
+          </div>
+
           <fieldset class="field field--choices">
             <legend class="field__label" data-i18n="ct.f.subject">Sujet</legend>
             <div class="choices">
@@ -117,34 +139,31 @@
               <label class="choice"><input type="radio" name="subject" value="pipeline" data-key="subject"><span data-i18n="ct.s2">Pipeline data</span></label>
               <label class="choice"><input type="radio" name="subject" value="automation" data-key="subject"><span data-i18n="ct.s4">Automatisation</span></label>
               <label class="choice"><input type="radio" name="subject" value="website" data-key="subject"><span data-i18n="ct.s5">Site web</span></label>
+              <label class="choice"><input type="radio" name="subject" value="call" data-key="subject"><span data-i18n="ct.s6">Appel découverte</span></label>
               <label class="choice"><input type="radio" name="subject" value="other" data-key="subject"><span data-i18n="ct.s3">Autre</span></label>
             </div>
           </fieldset>
 
           <label class="field">
             <span class="field__label">Message</span>
-            <textarea class="field__input field__input--area" name="message" rows="6" required data-key="message" data-i18n-attr="placeholder:ct.f.msg.ph" placeholder="Bonjour Ethan, …"></textarea>
+            <textarea class="field__input field__input--area" name="message" rows="6" required data-key="message" data-i18n-attr="placeholder:ct.f.msg.ph" placeholder="Votre contexte, vos données, ce que vous aimeriez obtenir, votre délai…"></textarea>
           </label>
 
           <div class="cform__foot">
             <button class="btn btn--blue btn--lg magnetic" type="submit" data-i18n="ct.f.send">Envoyer le message</button>
             <p class="cform__note" id="formNote" role="status" aria-live="polite" data-i18n="ct.f.note">Votre messagerie s'ouvrira avec le message pré-rempli.</p>
           </div>
+          <p class="cform__privacy" data-i18n="ct.f.privacy">Vos informations servent uniquement à vous répondre. Elles ne sont ni revendues ni utilisées pour de la prospection.</p>
         </form>
 
-        <aside class="qcard reqcard" aria-hidden="true" data-intro>
-          <div class="qcard__bar"><span class="nb__dots"><i></i><i></i><i></i></span><span>request.json</span><span class="qcard__tag reqcard__method">POST /contact</span></div>
-          <div class="json reqjson">
-            <span class="json__line">{</span>
-            <span class="json__line" data-line="name">  <span class="jk">"name"</span>: <span class="jv" data-out="name">null</span>,</span>
-            <span class="json__line" data-line="email">  <span class="jk">"email"</span>: <span class="jv" data-out="email">null</span>,</span>
-            <span class="json__line" data-line="subject">  <span class="jk">"subject"</span>: <span class="jv" data-out="subject">"powerbi"</span>,</span>
-            <span class="json__line" data-line="message">  <span class="jk">"message"</span>: <span class="jv" data-out="message">null</span>,</span>
-            <span class="json__line">  <span class="jk">"to"</span>: <span class="jv">"Ethan Corcher"</span>,</span>
-            <span class="json__line">  <span class="jk">"sent_at"</span>: <span class="jv" data-out="time">null</span></span>
-            <span class="json__line">}</span>
-          </div>
-          <div class="qcard__status reqcard__status"><span class="reqcard__dot"></span><span id="reqStatus" data-i18n="ct.r.idle">En attente de saisie…</span></div>
+        <aside class="nextcard" data-intro>
+          <p class="kicker" data-i18n="ct.n.kicker">Et ensuite ?</p>
+          <ol class="nextcard__steps">
+            <li><span class="nextcard__n">1</span><div><h3 data-i18n="ct.n1.t">Je lis votre message</h3><p data-i18n="ct.n1.p">Et je vous réponds sous 48 h ouvrées, souvent avant.</p></div></li>
+            <li><span class="nextcard__n">2</span><div><h3 data-i18n="ct.n2.t">On en parle 30 minutes</h3><p data-i18n="ct.n2.p">Un appel offert pour comprendre votre besoin et vos données.</p></div></li>
+            <li><span class="nextcard__n">3</span><div><h3 data-i18n="ct.n3.t">Vous recevez un devis</h3><p data-i18n="ct.n3.p">Périmètre, délai et prix fixe, par écrit, sans engagement.</p></div></li>
+          </ol>
+          <a class="text-link nextcard__link" href="services.html" data-i18n="ct.n.link">Voir les offres et les tarifs</a>
         </aside>
       </div>
     </section>
@@ -162,11 +181,6 @@
           <a class="channel" href="https://www.linkedin.com/in/ethan-corcher-4b4594290/" target="_blank" rel="noopener" data-reveal>
             <span class="channel__k">LinkedIn</span>
             <span class="channel__v">in/ethan-corcher</span>
-            <span class="text-link" data-i18n="ct.ch.open">Ouvrir</span>
-          </a>
-          <a class="channel" href="https://github.com/Ethan-crh" target="_blank" rel="noopener" data-reveal>
-            <span class="channel__k">GitHub</span>
-            <span class="channel__v">Ethan-crh</span>
             <span class="text-link" data-i18n="ct.ch.open">Ouvrir</span>
           </a>
           <!-- CV : dépose le PDF dans assets/cv/Ethan-Corcher-CV.pdf puis retire l'attribut « hidden » -->
@@ -224,9 +238,9 @@
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
   <script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
-  <script src="assets/js/i18n.js?v=30"></script>
+  <script src="assets/js/i18n.js?v=31"></script>
   <script src="assets/js/main.js?v=16"></script>
   <script src="assets/js/crop-tool.js?v=1"></script>
-  <script src="assets/js/contact.js?v=4"></script>
+  <script src="assets/js/contact.js?v=5"></script>
 </body>
 </html>
