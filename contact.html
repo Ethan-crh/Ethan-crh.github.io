@@ -103,7 +103,9 @@
     <!-- ================= FORMULAIRE + REQUÊTE ================= -->
     <section class="contact">
       <div class="container contact__grid">
-        <form class="cform" id="contactForm" novalidate data-intro>
+        <form class="cform" id="contactForm" name="contact" method="POST" data-netlify="true" netlify-honeypot="bot-field" novalidate data-intro>
+          <input type="hidden" name="form-name" value="contact">
+          <p hidden><label>Ne pas remplir : <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
           <div class="cform__row">
             <label class="field">
               <span class="field__label" data-i18n="ct.f.name">Nom</span>
@@ -238,9 +240,9 @@
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
   <script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
-  <script src="assets/js/i18n.js?v=33"></script>
+  <script src="assets/js/i18n.js?v=34"></script>
   <script src="assets/js/main.js?v=16"></script>
   <script src="assets/js/crop-tool.js?v=1"></script>
-  <script src="assets/js/contact.js?v=5"></script>
+  <script src="assets/js/contact.js?v=6"></script>
 </body>
 </html>

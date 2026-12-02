@@ -1,8 +1,8 @@
 /* =========================================================
    Page Contact — formulaire
-   Sans FORM_ENDPOINT : à l'envoi, la messagerie du visiteur
-   s'ouvre avec le message pré-rempli (lien mailto).
-   Avec FORM_ENDPOINT (Formspree…) : envoi direct, sans quitter la page.
+   Sur Netlify : envoi direct via Netlify Forms, sans quitter la page.
+   Ailleurs (GitHub Pages, serveur local) ou en cas d'échec :
+   la messagerie du visiteur s'ouvre avec le message pré-rempli (mailto).
    ========================================================= */
 (function () {
   "use strict";
@@ -10,9 +10,9 @@
   // Adresse email publique (utilisée partout sur cette page)
   const CONTACT_EMAIL = "ethancorcher@gmail.com";
 
-  // Envoi direct (Formspree ou Web3Forms) : coller ici l'URL du formulaire,
-  // ex. "https://formspree.io/f/xxxxxxx". Vide = ouverture de la messagerie.
-  const FORM_ENDPOINT = "";
+  // Netlify Forms ne fonctionne que sur un site hébergé par Netlify
+  const host = window.location.hostname;
+  const DIRECT = !/(^|\.)github\.io$|^localhost$|^127\.0\.0\.1$|^\[::1\]$|^$/.test(host);
 
   const $ = (s, c = document) => c.querySelector(s);
   const $$ = (s, c = document) => Array.from(c.querySelectorAll(s));
@@ -27,6 +27,10 @@
   const form = $("#contactForm");
   if (!form) return;
   const note = $("#formNote");
+  if (DIRECT) {
+    note.setAttribute("data-i18n", "ct.f.note.direct");
+    note.textContent = t("ct.f.note.direct", "Votre message m'arrive directement, sans ouvrir votre messagerie.");
+  }
 
   /* -------------------------------------------------------
      1. Arrivée depuis la page Services (contact.html?offre=…) :
@@ -101,16 +105,20 @@
       note.className = "cform__note is-ok";
       window.location.href = "mailto:" + CONTACT_EMAIL + "?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(body);
     };
-    if (!FORM_ENDPOINT) { openMail(); return; }
+    if (!DIRECT) { openMail(); return; }
 
-    data.set("_subject", subject);
-    data.set("subject", subjectLabel);
+    // Netlify utilise le champ « subject » comme objet de l'email de notification
+    data.set("subject", subject);
     data.set("budget", budgetLabel);
     const btn = $('[type="submit"]', form);
     if (btn) btn.disabled = true;
     note.textContent = t("ct.r.sending", "Envoi en cours…");
     note.className = "cform__note";
-    fetch(FORM_ENDPOINT, { method: "POST", body: data, headers: { Accept: "application/json" } })
+    fetch("/", {
+      method: "POST",
+      headers: { "Content-Type": "application/x-www-form-urlencoded" },
+      body: new URLSearchParams(data).toString(),
+    })
       .then((r) => {
         if (!r.ok) throw new Error(r.status);
         note.textContent = t("ct.f.sent", "Merci ! Votre message est bien parti : je vous réponds sous 48 h ouvrées.");
